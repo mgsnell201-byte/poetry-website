@@ -48,9 +48,108 @@ document.addEventListener('DOMContentLoaded', () => {
 
   audio.addEventListener('ended', stopPlayback);
 
-  // Cloudflare Worker Comment Submission (/api/note)
+  // Cloudflare Worker Comment Submission (/api/note) & Public Reader Notes (/api/notes)
   const form = document.getElementById('comment-form');
   const status = document.getElementById('comment-status');
+  const pieceId = document.querySelector('.vote-bar[data-vote-id]')?.dataset.voteId || '';
+  const commentsSection = document.getElementById('comments');
+
+  if (pieceId && commentsSection) {
+    const subtitle = commentsSection.querySelector('.section-link');
+    if (subtitle && subtitle.textContent.trim() === 'Sent directly via email') {
+      subtitle.textContent = 'Moderated before posting';
+    }
+
+    if (form && !form.querySelector('input[name="private"]')) {
+      const actions = form.querySelector('.form-actions');
+      if (actions) {
+        const label = document.createElement('label');
+        label.className = 'form-checkbox';
+        label.innerHTML =
+          '<input type="checkbox" name="private" value="1"> <span>Keep this note private (don\'t publish)</span>';
+        form.insertBefore(label, actions);
+      }
+    }
+
+    const VISIBLE_LIMIT = 5;
+    fetch(`/api/notes?id=${encodeURIComponent(pieceId)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const notes = Array.isArray(data?.notes) ? data.notes : [];
+        if (notes.length === 0) return;
+
+        const section = document.createElement('section');
+        section.className = 'section';
+        section.id = 'reader-notes';
+
+        const head = document.createElement('div');
+        head.className = 'section-head';
+        const title = document.createElement('h2');
+        title.className = 'section-title';
+        title.textContent = `Reader Notes (${notes.length})`;
+        head.appendChild(title);
+        section.appendChild(head);
+
+        const card = document.createElement('div');
+        card.className = 'card reader-notes-list';
+
+        const renderNote = (note) => {
+          const item = document.createElement('article');
+          item.className = 'reader-note';
+
+          const meta = document.createElement('div');
+          meta.className = 'reader-note-meta';
+
+          const author = document.createElement('span');
+          author.className = 'reader-note-author';
+          author.textContent = note.name || 'Reader';
+
+          const date = document.createElement('span');
+          date.className = 'reader-note-date';
+          if (note.created_at) {
+            date.textContent = new Date(note.created_at).toLocaleDateString('en-US', {
+              month: 'short',
+              day: 'numeric',
+              year: 'numeric',
+            });
+          }
+
+          meta.appendChild(author);
+          if (date.textContent) meta.appendChild(date);
+
+          const body = document.createElement('p');
+          body.className = 'reader-note-body';
+          body.textContent = note.message || '';
+
+          item.appendChild(meta);
+          item.appendChild(body);
+          return item;
+        };
+
+        notes.slice(0, VISIBLE_LIMIT).forEach((n) => card.appendChild(renderNote(n)));
+
+        if (notes.length > VISIBLE_LIMIT) {
+          const moreWrap = document.createElement('div');
+          moreWrap.className = 'reader-notes-more-wrap';
+          const moreBtn = document.createElement('button');
+          moreBtn.type = 'button';
+          moreBtn.className = 'btn btn-outline reader-notes-more';
+          const remaining = notes.length - VISIBLE_LIMIT;
+          moreBtn.textContent = `Show older notes (${remaining})`;
+          moreBtn.addEventListener('click', () => {
+            notes.slice(VISIBLE_LIMIT).forEach((n) => card.insertBefore(renderNote(n), moreWrap));
+            moreWrap.remove();
+          });
+          moreWrap.appendChild(moreBtn);
+          card.appendChild(moreWrap);
+        }
+
+        section.appendChild(card);
+        commentsSection.parentNode.insertBefore(section, commentsSection);
+      })
+      .catch(() => {});
+  }
+
   if (!form || !status) return;
 
   form.addEventListener('submit', async (e) => {
@@ -64,6 +163,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     try {
       const formData = new FormData(form);
+      if (pieceId && !formData.get('piece_id')) {
+        formData.set('piece_id', pieceId);
+      }
       const res = await fetch('/api/note', {
         method: 'POST',
         body: formData,
@@ -71,7 +173,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const data = await res.json();
       if (res.ok && data.success) {
         status.className = 'form-status is-success';
-        status.textContent = 'Thank you — your comment has been sent.';
+        if (data.private) {
+          status.textContent = 'Thank you — your private note has been sent.';
+        } else if (pieceId) {
+          status.textContent = 'Thank you — your note has been sent for approval.';
+        } else {
+          status.textContent = 'Thank you — your comment has been sent.';
+        }
         form.reset();
       } else {
         status.className = 'form-status is-error';

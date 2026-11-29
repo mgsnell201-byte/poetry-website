@@ -304,7 +304,7 @@ def write_poem_pages() -> list[tuple[str, str]]:
     <section class="section" id="comments">
       <div class="section-head">
         <h2 class="section-title">Leave a Note</h2>
-        <span class="section-link">Sent directly via email</span>
+        <span class="section-link">Moderated before posting</span>
       </div>
       <div class="card">
         <form class="comment-form" id="comment-form" action="/api/note" method="POST">
@@ -326,6 +326,11 @@ def write_poem_pages() -> list[tuple[str, str]]:
             <label for="comment-message">Comment</label>
             <textarea id="comment-message" name="message" placeholder="Share a thought..." required></textarea>
           </div>
+
+          <label class="form-checkbox">
+            <input type="checkbox" name="private" value="1">
+            <span>Keep this note private (don&#x27;t publish)</span>
+          </label>
 
           <div class="form-actions">
             <button class="btn btn-primary" type="submit">Send Comment</button>
