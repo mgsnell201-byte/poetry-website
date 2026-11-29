@@ -89,3 +89,27 @@ How readers can narrow down ~500 poems and build their own reading session:
    - A small curated tab or shelf of 8–12 flagship poems so first-time visitors immediately experience your best work.
 5. **Optional 1–2 Line Opening Teaser**
    - A brief preview of the poem's opening lines on hover or in a list view.
+
+---
+
+## 7. Automated Backups & Disaster Recovery
+### Daily Automated Backup
+- **`backup-site.bat`** (runs `scripts/backup_site.py`):
+  1. Exports Cloudflare D1 (`osmoticpoet-votes` — both `votes` and `notes` tables) to `d1-backup.sql`.
+  2. Zips the entire site (including `d1-backup.sql`, `HOW_TO_USE.md`, `mailer-worker/`, `scripts/`, poems, MP3s, and images, while skipping `.wrangler/`, `unsloth-tmp/`, `music/youtube-maker/`, and `backups/`) to Google Drive (`My Drive\Poetry-Website-Backups\osmoticpoet-YYYY-MM-DD.zip`).
+  3. Keeps the **7 newest daily zips** and deletes older ones.
+- **Schedule:** Windows Task Scheduler task **`OsmoticPoet Daily Backup`** runs daily at **8:30 PM** (with `StartWhenAvailable` enabled to catch up if the PC was off).
+- `d1-backup.sql` and `backups/` are listed in `.gitignore` and `.cfignore` so they stay out of GitHub and public Cloudflare Pages deploys.
+
+### Full Restore Checklist (Any PC / Any LLM)
+1. Unzip the latest `osmoticpoet-YYYY-MM-DD.zip` into your project folder (e.g. `F:\Poetry Website\`).
+2. Authenticate Wrangler (if on a new PC):
+   `npx wrangler login`
+3. Restore Cloudflare D1 (`votes` + `notes`):
+   - *(If recreating the D1 database from scratch: run `npx wrangler d1 create osmoticpoet-votes` and update `database_id` in `mailer-worker\wrangler.toml`.)*
+   - Import the backup: `npx wrangler d1 execute osmoticpoet-votes --remote --file=d1-backup.sql`
+4. Deploy the backend Worker (`osmoticpoet-mailer`):
+   `npx --prefix mailer-worker wrangler deploy --config mailer-worker\wrangler.toml`
+5. Deploy the Cloudflare Pages site (`osmoticpoet`):
+   `npx wrangler pages deploy . --project-name osmoticpoet`
+6. *(Optional)* Push the restored folder to GitHub (`git push`).
