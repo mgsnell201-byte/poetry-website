@@ -13,3 +13,5 @@ poetry/poems/*.txt
 poetry/poems/*.json
 music/tracks/*.txt
 music/tracks/*.json
+d1-backup.sql
+backups/

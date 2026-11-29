@@ -5,3 +5,5 @@ music/youtube-maker/
 poetry/inbox/
 assets/images/originals/
 mailer-worker/.wrangler/
+d1-backup.sql
+backups/
