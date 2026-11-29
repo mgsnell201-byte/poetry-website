@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 D1_BACKUP = ROOT / "d1-backup.sql"
-KEEP_BACKUPS = 14
+KEEP_BACKUPS = 7
 SKIP_DIRS = {".wrangler", "unsloth-tmp", "youtube-maker", "backups", "__pycache__", "node_modules"}
 
 
