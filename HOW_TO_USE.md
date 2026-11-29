@@ -58,9 +58,17 @@ Use **lowercase filenames with hyphens** (no spaces) and give matching files the
 
 ---
 
-## 5. Comments (Cloudflare Worker)
-- Every poem and song page has a **Leave a Note** form that posts to `/api/note`, handled by the `osmoticpoet-mailer` Cloudflare Worker (`mailer-worker/`).
+## 5. Comments & Reader Notes (Cloudflare Worker + D1)
+- Every poem and song page has a **Leave a Note** form that posts to `/api/note`, handled by the `osmoticpoet-mailer` Cloudflare Worker (`mailer-worker/src/index.js`).
 - Comments are emailed straight to `mgsnell201@gmail.com` via Cloudflare Email Sending (`notes@osmoticpoet.com`), with the poem or song title in the email subject.
+- **Public vs. Private:**
+  - If the visitor leaves **"Keep this note private (don't publish)"** unchecked (on poem/music pages), the note is saved as `pending` in the Cloudflare D1 database (`osmoticpoet-votes`, `notes` table) and your email includes one-click **Approve & Publish** and **Delete Note** links (`/api/note/moderate`).
+  - If **"Keep this note private"** is checked (or on `about/index.html`), nothing is saved in D1 — it is only emailed to you.
+  - Visitor email addresses are **never** stored in D1 or shown publicly.
+- **Display on pages:** Approved notes load via `/api/notes?id=<piece_id>` above **Leave a Note** (showing the 5 newest notes plus a **Show older notes** button if there are more than 5; hidden when 0).
+- **Worker deploy / D1 backup commands (if rebuilding from scratch):**
+  - Redeploy Worker: `npx --prefix mailer-worker wrangler deploy --config mailer-worker\wrangler.toml`
+  - Export D1 votes & comments backup: `npx wrangler d1 export osmoticpoet-votes --remote --output=d1-backup.sql`
 
 ---
 
