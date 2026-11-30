@@ -872,6 +872,101 @@ def write_sitemap() -> None:
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
+def _strip_html_text(raw_html: str) -> str:
+    main_m = re.search(r"<main[^>]*>(.*?)</main>", raw_html, re.DOTALL | re.I)
+    chunk = main_m.group(1) if main_m else raw_html
+    chunk = re.sub(r"<(script|style|svg)[^>]*>.*?</\1>", " ", chunk, flags=re.DOTALL | re.I)
+    chunk = re.sub(r"<[^>]+>", " ", chunk)
+    return " ".join(html.unescape(chunk).split())
+
+
+def write_search_index() -> None:
+    entries: list[dict[str, object]] = []
+
+    # 1. Core site pages (so words like "email", "privacy", "about", etc. match)
+    core_pages = [
+        ("Home", "/", ROOT / "index.html"),
+        ("Poetry Archive", "/poetry/", ROOT / "poetry" / "index.html"),
+        ("Music", "/music/", ROOT / "music" / "index.html"),
+        ("About & Contact", "/about/", ROOT / "about" / "index.html"),
+        ("Privacy Policy", "/privacy", ROOT / "privacy.html"),
+    ]
+    for title, url, path in core_pages:
+        if path.exists():
+            txt = _strip_html_text(path.read_text(encoding="utf-8", errors="ignore"))
+            entries.append({"title": title, "url": url, "type": "Page", "tags": [], "text": txt[:2500]})
+
+    # 2. Themed Collection pages
+    for col in COLLECTIONS:
+        entries.append({
+            "title": col["title"],
+            "url": f"/poetry/{col['slug']}",
+            "type": "Collection",
+            "tags": [],
+            "text": f"{col['description']} {col['intro']}",
+        })
+
+    # 3. All Poems (title, full text, Author's Note, tags/collections)
+    for p in sorted(POEMS_DATA.glob("*.txt")):
+        stem = p.stem
+        raw = p.read_text(encoding="utf-8", errors="ignore")
+        title, has_t, parsed_tags, body, inline_note = parse_poem_file(raw, title_from_stem(stem))
+        tags = parsed_tags if has_t else get_poem_tags(stem)
+        raw_tags = parse_raw_tags_from_text(raw)
+        cols = get_poem_collections(stem, title, body, tags, raw_tags)
+        all_tags = list(dict.fromkeys([*tags, *(c["title"] for c in cols)]))
+        full_text = " ".join(f"{body} {inline_note}".split())
+        entries.append({
+            "title": title,
+            "url": f"/poetry/{stem}",
+            "type": "Poem",
+            "tags": all_tags,
+            "text": full_text,
+        })
+
+    # 4. All Music tracks
+    music_dir = ROOT / "music"
+    tracks_dir = music_dir / "tracks"
+    col_slugs = {c["slug"] for c in COLLECTIONS}
+    for p in sorted(music_dir.glob("*.html")):
+        if p.name == "index.html":
+            continue
+        stem = p.stem
+        title = title_from_stem(stem)
+        html_raw = p.read_text(encoding="utf-8", errors="ignore")
+        h1_m = re.search(r"<h1[^>]*>(.*?)</h1>", html_raw, re.DOTALL | re.I)
+        if h1_m:
+            title = html.unescape(re.sub(r"<[^>]+>", "", h1_m.group(1)).strip())
+        lyrics_path = tracks_dir / f"{stem}.txt"
+        if lyrics_path.exists():
+            import publish_music as pm
+            _mt, _my, _mht, _mtags, _minst, m_lyrics, m_note = pm.parse_music_text(lyrics_path.read_text(encoding="utf-8", errors="ignore"))
+            lyrics = " ".join(f"{m_lyrics} {m_note}".split())
+        else:
+            lyrics = ""
+        tags: list[str] = []
+        meta_p = tracks_dir / f"{stem}.json"
+        if meta_p.exists():
+            try:
+                tlist = json.loads(meta_p.read_text(encoding="utf-8")).get("tags", [])
+                if isinstance(tlist, list):
+                    tags = [str(t) for t in tlist if t]
+            except Exception:
+                pass
+        entries.append({
+            "title": title,
+            "url": f"/music/{stem}",
+            "type": "Music",
+            "tags": tags,
+            "text": lyrics,
+        })
+
+    (ROOT / "search-index.json").write_text(
+        json.dumps(entries, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
+
+
 def replace_section(path: Path, start_marker: str, end_marker: str, new_body: str) -> None:
     text = path.read_text(encoding="utf-8")
     pattern = re.compile(
@@ -918,6 +1013,7 @@ if __name__ == "__main__":
     replace_section(POEMS_DIR / "index.html", "<!-- POEMS_START -->", "<!-- POEMS_END -->", build_poem_cards(items, "../", "", include_controls=True))
     replace_section(ROOT / "index.html", "<!-- HOME_POEMS_START -->", "<!-- HOME_POEMS_END -->", build_poem_cards(items[:4], "", "poetry/"))
     write_sitemap()
+    write_search_index()
     print(f"Done. Processed {created} new poem(s), generated {len(items)} poem page(s), and updated index.html + poetry/index.html.")
     git_push_if_configured()
     deploy_cloudflare()

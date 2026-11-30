@@ -47,44 +47,125 @@ def extract_youtube_id(raw: str) -> str:
     return ""
 
 
-def parse_music_text(raw: str) -> tuple[str, str, list[str], bool, str]:
-    lines = raw.splitlines()
+def clean_snippet(text: str, max_len: int = 135) -> str:
+    flat = " ".join(ln.strip() for ln in text.splitlines() if ln.strip())
+    if len(flat) <= max_len:
+        return flat
+    cut = flat[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return f"{cut}..."
+
+
+def format_note_html(raw_note: str) -> str:
+    paras = [p.strip() for p in re.split(r"\n\s*\n", raw_note.strip()) if p.strip()]
+    out = []
+    for p in paras:
+        esc = html.escape(" ".join(p.splitlines()))
+        esc = re.sub(r"\*(.+?)\*", r"<em>\1</em>", esc)
+        out.append(f'        <p style="margin: 0 0 14px; line-height: 1.7; color: var(--text);">{esc}</p>')
+    if out:
+        out[-1] = out[-1].replace("margin: 0 0 14px;", "margin: 0;")
+    return "\n".join(out)
+
+
+def parse_music_text(raw: str) -> tuple[str, str, bool, list[str], bool, str, str]:
+    lines = raw.strip().splitlines()
     title = lines[0].strip() if lines else ""
     yt_id = ""
+    has_tags = False
     tags: list[str] = []
     instrumental = False
-    idx = 1
-    while idx < len(lines):
-        ln = lines[idx].strip()
-        if re.match(r"^youtube\s*:", ln, re.I):
-            yt_id = extract_youtube_id(re.sub(r"^youtube\s*:\s*", "", ln, flags=re.I))
-            idx += 1
-        elif re.match(r"^tags\s*:", ln, re.I):
-            tag_str = re.sub(r"^tags\s*:\s*", "", ln, flags=re.I)
-            for part in re.split(r"[,;|]+", tag_str):
-                key = part.strip().lower()
-                if key in TAG_MAP and TAG_MAP[key] not in tags:
-                    tags.append(TAG_MAP[key])
-            idx += 1
-        elif re.match(r"^instrumental\s*:", ln, re.I):
-            val = re.sub(r"^instrumental\s*:\s*", "", ln, flags=re.I).strip().lower()
-            instrumental = val in ("true", "yes", "1")
-            idx += 1
-        elif ln == "" and idx == 1:
-            break
-        elif ln == "":
-            idx += 1
-            break
-        else:
-            break
-    lyrics = "\n".join(lines[idx:]).strip()
+    rest = lines[1:] if len(lines) > 1 else []
+
+    body_lines: list[str] = []
+    note_lines: list[str] = []
+    in_note = False
+    in_header = True
+
+    for ln in rest:
+        stripped = ln.strip()
+        if stripped.startswith("#"):
+            continue
+        if not in_note and (re.match(r"^\s*---\s*$", ln) or re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I)):
+            in_note = True
+            in_header = False
+            if re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I):
+                after = re.sub(r"^\s*author'?s?\s*note\s*:\s*", "", ln, flags=re.I).strip()
+                if after:
+                    note_lines.append(after)
+            continue
+        if in_note:
+            if not note_lines and re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I):
+                after = re.sub(r"^\s*author'?s?\s*note\s*:\s*", "", ln, flags=re.I).strip()
+                if after:
+                    note_lines.append(after)
+            else:
+                note_lines.append(ln)
+            continue
+
+        if in_header:
+            if re.match(r"^youtube\s*:", stripped, re.I):
+                yt_id = extract_youtube_id(re.sub(r"^youtube\s*:\s*", "", stripped, flags=re.I))
+                continue
+            if re.match(r"^tags\s*:", stripped, re.I):
+                has_tags = True
+                tag_str = re.sub(r"^tags\s*:\s*", "", stripped, flags=re.I)
+                for part in re.split(r"[,;|]+", tag_str):
+                    key = part.strip().lower()
+                    if key in TAG_MAP and TAG_MAP[key] not in tags:
+                        tags.append(TAG_MAP[key])
+                continue
+            if re.match(r"^instrumental\s*:", stripped, re.I):
+                val = re.sub(r"^instrumental\s*:\s*", "", stripped, flags=re.I).strip().lower()
+                instrumental = val in ("true", "yes", "1")
+                continue
+            if re.match(r"^(categories|pills)\s*:\s*$", stripped, re.I):
+                has_tags = True
+                continue
+            chk = re.match(r"^\s*\[([^\]]*)\]\s*(.+?)\s*$", ln)
+            if chk:
+                has_tags = True
+                if chk.group(1).strip().lower() in ("x", "✓", "✔", "1", "yes"):
+                    key = chk.group(2).strip().lower()
+                    if key in TAG_MAP and TAG_MAP[key] not in tags:
+                        tags.append(TAG_MAP[key])
+                continue
+            if stripped == "":
+                continue
+            in_header = False
+
+        body_lines.append(ln)
+
+    lyrics = "\n".join(body_lines).strip()
+    if re.match(r"^lyrics go here", lyrics, re.I):
+        lyrics = ""
     if instrumental or "Instrumental" in tags:
         instrumental = True
         if "Instrumental" not in tags:
             tags.insert(0, "Instrumental")
     elif lyrics and "Vocal" not in tags:
         tags.insert(0, "Vocal")
-    return title, yt_id, tags, instrumental, lyrics
+    inline_note = "\n".join(note_lines).strip()
+    return title, yt_id, has_tags, tags, instrumental, lyrics, inline_note
+
+
+def sync_track_json(stem: str, updates: dict[str, object]) -> None:
+    meta_path = TRACKS / f"{stem}.json"
+    meta: dict[str, object] = {}
+    if meta_path.exists():
+        try:
+            loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                meta = loaded
+        except Exception:
+            pass
+    if "added_at" not in meta:
+        meta["added_at"] = time.time()
+    for k, v in updates.items():
+        if v is None:
+            meta.pop(k, None)
+        else:
+            meta[k] = v
+    meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
 
 def fetch_youtube_thumbnail(yt_id: str, dest: Path) -> bool:
@@ -200,9 +281,10 @@ def process_inbox() -> int:
         parsed_tags: list[str] = []
         instrumental = False
         cleaned_lyrics = ""
+        raw_txt = ""
         if lyrics_file:
             raw_txt = lyrics_file.read_text(encoding="utf-8", errors="ignore")
-            parsed_title, yt_id, parsed_tags, instrumental, cleaned_lyrics = parse_music_text(raw_txt)
+            parsed_title, yt_id, _has_tags, parsed_tags, instrumental, cleaned_lyrics, _note = parse_music_text(raw_txt)
 
         out_mp4 = TRACKS / f"{stem}.mp4"
         out_mp3 = TRACKS / f"{stem}.mp3"
@@ -214,16 +296,14 @@ def process_inbox() -> int:
                 shutil.move(str(image), str(PROCESSED / image.name))
             else:
                 fetch_youtube_thumbnail(yt_id, IMAGES / f"{stem}.jpg")
-            meta_obj: dict[str, object] = {"youtube_id": yt_id, "added_at": time.time()}
-            if parsed_title:
-                meta_obj["title"] = parsed_title
-            if parsed_tags:
-                meta_obj["tags"] = parsed_tags
-            if instrumental:
-                meta_obj["instrumental"] = True
-            (TRACKS / f"{stem}.json").write_text(json.dumps(meta_obj, indent=2), encoding="utf-8")
-            if cleaned_lyrics:
-                (TRACKS / f"{stem}.txt").write_text(cleaned_lyrics + "\n", encoding="utf-8")
+            sync_track_json(stem, {
+                "youtube_id": yt_id,
+                "title": parsed_title or None,
+                "tags": list(dict.fromkeys(parsed_tags)) if parsed_tags else None,
+                "instrumental": True if instrumental else None,
+            })
+            if raw_txt:
+                (TRACKS / f"{stem}.txt").write_text(raw_txt.strip() + "\n", encoding="utf-8")
             if lyrics_file:
                 shutil.move(str(lyrics_file), str(PROCESSED / lyrics_file.name))
             count += 1
@@ -294,18 +374,16 @@ def process_inbox() -> int:
         else:
             continue
 
-        meta_obj = {"has_video": has_video, "added_at": time.time()}
-        if parsed_tags:
-            meta_obj["tags"] = parsed_tags
-        if instrumental:
-            meta_obj["instrumental"] = True
-        (TRACKS / f"{stem}.json").write_text(
-            json.dumps(meta_obj, indent=2), encoding="utf-8"
-        )
+        sync_track_json(stem, {
+            "has_video": has_video,
+            "title": parsed_title or None,
+            "tags": list(dict.fromkeys(parsed_tags)) if parsed_tags else None,
+            "instrumental": True if instrumental else None,
+        })
 
         if "lyrics" in files:
-            if cleaned_lyrics:
-                (TRACKS / f"{stem}.txt").write_text(cleaned_lyrics + "\n", encoding="utf-8")
+            if raw_txt:
+                (TRACKS / f"{stem}.txt").write_text(raw_txt.strip() + "\n", encoding="utf-8")
             shutil.move(str(files["lyrics"]), str(PROCESSED / files["lyrics"].name))
 
         count += 1
@@ -385,23 +463,69 @@ def write_track_pages() -> list[str]:
             if next_stem
             else '<span class="piece-nav-btn is-disabled" aria-disabled="true">Next Track &rarr;</span>'
         )
-        desc_esc = html.escape(f"Listen to {title} by Marvin Snell (OsmoticPoet).")
+        lyrics_path = TRACKS / f"{stem}.txt"
+        inline_note = ""
+        parsed_tags: list[str] = get_track_tags(stem)
+        is_inst = stem in instrumentals
+        yt_id = yt_ids.get(stem, "")
+        if lyrics_path.exists():
+            raw_track_txt = lyrics_path.read_text(encoding="utf-8")
+            p_title, p_yt, p_has_tags, p_tags, p_inst, p_lyrics, inline_note = parse_music_text(raw_track_txt)
+            # Only treat line 1 as title if it's a template-format file (has YouTube/Categories/Tags/---)
+            if p_has_tags or p_yt or inline_note or re.search(r"^(youtube|categories|pills|tags)\s*:", raw_track_txt, re.M | re.I):
+                if p_title:
+                    title = p_title
+                    title_esc = html.escape(title)
+                if p_yt:
+                    yt_id = p_yt
+                if p_has_tags:
+                    parsed_tags = p_tags
+                    sync_track_json(stem, {
+                        "title": title,
+                        "youtube_id": yt_id or None,
+                        "tags": list(dict.fromkeys(parsed_tags)) if parsed_tags else None,
+                        "instrumental": True if p_inst else None,
+                    })
+                is_inst = p_inst
+                clean_lyrics = p_lyrics
+            else:
+                clean_lyrics = raw_track_txt.strip()
+            if clean_lyrics:
+                lyrics_html = html.escape(clean_lyrics)
+                lyrics_cls = "poem-stanza"
+            elif is_inst:
+                lyrics_html = "Instrumental track — no lyrics."
+                lyrics_cls = "poem-stanza muted"
+            else:
+                lyrics_html = "Lyrics not added yet."
+                lyrics_cls = "poem-stanza muted"
+        elif is_inst:
+            clean_lyrics = ""
+            lyrics_html = "Instrumental track — no lyrics."
+            lyrics_cls = "poem-stanza muted"
+        else:
+            clean_lyrics = ""
+            lyrics_html = "Lyrics not added yet."
+            lyrics_cls = "poem-stanza muted"
+
+        if inline_note:
+            note_plain = re.sub(r"\*(.+?)\*", r"\1", " ".join(inline_note.splitlines()))
+            desc_raw = clean_snippet(note_plain, 155)
+        elif clean_lyrics:
+            desc_raw = f"{title} — Original song by Marvin Snell (OsmoticPoet). {clean_snippet(clean_lyrics, 100)}"
+        else:
+            desc_raw = f"Listen to {title} by Marvin Snell (OsmoticPoet)."
+        desc_esc = html.escape(desc_raw[:160].rsplit(" ", 1)[0] if len(desc_raw) > 160 else desc_raw)
+
+        primary_tag = next((t for t in parsed_tags if t not in ("Vocal", "Instrumental")), parsed_tags[0] if parsed_tags else "")
+        cand_title = f"{title} — {primary_tag} Song | OsmoticPoet" if primary_tag else f"{title} | OsmoticPoet"
+        page_title_esc = html.escape(cand_title if len(cand_title) <= 68 else f"{title} | OsmoticPoet")
+
         cover = find_cover(stem, "../")
         og_img = f"https://osmoticpoet.com/{cover.removeprefix('../')}" if cover else "https://osmoticpoet.com/assets/images/the-rooms-we-leave.jpg"
         mp4_src = f"tracks/{stem}.mp4" if stem in mp4s else ""
         mp3_src = f"tracks/{stem}.mp3" if stem in mp3s else ""
         has_video = track_has_video(stem, bool(mp4_src), bool(cover))
-
-        lyrics_path = TRACKS / f"{stem}.txt"
-        if lyrics_path.exists():
-            lyrics_html = html.escape(lyrics_path.read_text(encoding="utf-8").strip())
-            lyrics_cls = "poem-stanza"
-        elif stem in instrumentals:
-            lyrics_html = "Instrumental track — no lyrics."
-            lyrics_cls = "poem-stanza muted"
-        else:
-            lyrics_html = "Lyrics not added yet."
-            lyrics_cls = "poem-stanza muted"
 
         ld_json = json.dumps({
             "@context": "https://schema.org",
@@ -409,11 +533,42 @@ def write_track_pages() -> list[str]:
             "name": title,
             "url": f"https://osmoticpoet.com/music/{stem}",
             "image": og_img,
-            "description": html.unescape(desc_esc),
+            "description": desc_raw[:160],
+            "inLanguage": "en",
+            "genre": parsed_tags or ["Original Music"],
+            "keywords": ", ".join(dict.fromkeys([*parsed_tags, "original music", "song", "OsmoticPoet"])),
             "byArtist": {"@type": "Person", "name": "Marvin Snell", "alternateName": "OsmoticPoet"},
         }, ensure_ascii=False)
 
-        yt_id = yt_ids.get(stem, "")
+        author_note_section = ""
+        if inline_note:
+            note_body = format_note_html(inline_note)
+            author_note_section = f"""
+    <section class="section" aria-label="Author's Note">
+      <div class="section-head">
+        <h2 class="section-title">Author&#x27;s Note</h2>
+      </div>
+      <div class="card">
+{note_body}
+      </div>
+    </section>
+"""
+
+        other_stems = [s for s in stems if s != stem][:3]
+        related_section = ""
+        if other_stems:
+            rel_cards = build_track_cards(other_stems, "../", "")
+            related_section = f"""
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">More Music</h2>
+        <a class="section-link" href="./">View all &rarr;</a>
+      </div>
+      <div class="media-grid media-grid--landscape">
+{rel_cards}
+      </div>
+    </section>
+"""
         if yt_id:
             visual_html = f"""          <div class="video-embed">
             <iframe src="https://www.youtube-nocookie.com/embed/{html.escape(yt_id)}" title="{title_esc}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
@@ -440,11 +595,11 @@ def write_track_pages() -> list[str]:
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title_esc} — OsmoticPoet</title>
+  <title>{page_title_esc}</title>
   <meta name="description" content="{desc_esc}">
   <link rel="canonical" href="https://osmoticpoet.com/music/{stem}">
   <meta property="og:type" content="music.song">
-  <meta property="og:title" content="{title_esc} — OsmoticPoet">
+  <meta property="og:title" content="{page_title_esc}">
   <meta property="og:description" content="{desc_esc}">
   <meta property="og:url" content="https://osmoticpoet.com/music/{stem}">
   <meta property="og:image" content="{og_img}">
@@ -497,7 +652,7 @@ def write_track_pages() -> list[str]:
         </div>
       </div>
     </section>
-
+{author_note_section}{related_section}
     <section class="section" id="comments">
       <div class="section-head">
         <h2 class="section-title">Leave a Note</h2>
@@ -655,6 +810,11 @@ if __name__ == "__main__":
     replace_section(MUSIC_DIR / "index.html", "<!-- TRACKS_START -->", "<!-- TRACKS_END -->", build_track_cards(stems, "../", "", include_controls=True))
     replace_section(ROOT / "index.html", "<!-- HOME_TRACKS_START -->", "<!-- HOME_TRACKS_END -->", build_track_cards(stems[:4], "", "music/"))
     write_sitemap()
+    try:
+        import publish_poetry as pp
+        pp.write_search_index()
+    except Exception:
+        pass
     print(f"Done. Processed {created} new track(s), generated {len(stems)} track page(s), and updated index.html + music/index.html.")
     git_push_if_configured()
     deploy_cloudflare()

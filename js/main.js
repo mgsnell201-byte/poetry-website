@@ -570,3 +570,144 @@ document.addEventListener('dragstart', (e) => {
     }
   });
 });
+
+// Sitewide Header Search
+(() => {
+  const navInner = document.querySelector('.site-header .nav-inner');
+  if (!navInner) return;
+
+  const wrap = document.createElement('div');
+  wrap.className = 'site-search';
+  wrap.innerHTML = `
+    <svg class="site-search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    <input class="site-search-input" type="search" placeholder="Search poems, music, topics..." aria-label="Search site" autocomplete="off">
+    <div class="site-search-results" hidden></div>
+  `;
+
+  const menuToggle = navInner.querySelector('.menu-toggle');
+  if (menuToggle) {
+    navInner.insertBefore(wrap, menuToggle);
+  } else {
+    navInner.appendChild(wrap);
+  }
+
+  const input = wrap.querySelector('.site-search-input');
+  const resultsBox = wrap.querySelector('.site-search-results');
+  let indexCache = null;
+  let indexPromise = null;
+
+  const loadIndex = () => {
+    if (indexCache) return Promise.resolve(indexCache);
+    if (!indexPromise) {
+      indexPromise = fetch('/search-index.json')
+        .then((r) => (r.ok ? r.json() : []))
+        .then((data) => {
+          indexCache = Array.isArray(data) ? data : [];
+          return indexCache;
+        })
+        .catch(() => []);
+    }
+    return indexPromise;
+  };
+
+  const makeSnippet = (text, q) => {
+    if (!text) return '';
+    const idx = text.toLowerCase().indexOf(q);
+    if (idx === -1) return text.slice(0, 95) + (text.length > 95 ? '...' : '');
+    const start = Math.max(0, idx - 30);
+    const end = Math.min(text.length, idx + q.length + 65);
+    return (start > 0 ? '...' : '') + text.slice(start, end) + (end < text.length ? '...' : '');
+  };
+
+  const renderResults = (qRaw) => {
+    const q = qRaw.trim().toLowerCase();
+    if (q.length < 2) {
+      resultsBox.hidden = true;
+      resultsBox.innerHTML = '';
+      return;
+    }
+    const terms = q.split(/\s+/).filter(Boolean);
+    const scored = [];
+    for (const item of indexCache || []) {
+      const titleL = (item.title || '').toLowerCase();
+      const tagsL = (item.tags || []).join(' ').toLowerCase();
+      const textL = (item.text || '').toLowerCase();
+      const combined = `${titleL} ${tagsL} ${textL}`;
+      if (!terms.every((t) => combined.includes(t))) continue;
+
+      let score = 0;
+      if (titleL === q) score += 100;
+      else if (titleL.includes(q)) score += 50;
+      else if (terms.every((t) => titleL.includes(t))) score += 30;
+      if (tagsL.includes(q)) score += 20;
+      if (item.type === 'Page' || item.type === 'Collection') score += 10;
+      if (textL.includes(q)) score += 5;
+      scored.push({ item, score });
+    }
+    scored.sort((a, b) => b.score - a.score);
+    const top = scored.slice(0, 10);
+
+    resultsBox.innerHTML = '';
+    if (!top.length) {
+      const empty = document.createElement('div');
+      empty.className = 'site-search-empty';
+      empty.textContent = 'No matching poems, songs, or pages found.';
+      resultsBox.appendChild(empty);
+    } else {
+      for (const { item } of top) {
+        const a = document.createElement('a');
+        a.className = 'site-search-item';
+        a.href = item.url;
+        const head = document.createElement('div');
+        head.className = 'site-search-item-head';
+        const titleEl = document.createElement('span');
+        titleEl.className = 'site-search-item-title';
+        titleEl.textContent = item.title;
+        const badge = document.createElement('span');
+        badge.className = 'site-search-badge';
+        badge.textContent = item.type;
+        head.appendChild(titleEl);
+        head.appendChild(badge);
+        a.appendChild(head);
+        const snip = makeSnippet(item.text || (item.tags || []).join(', '), terms[0] || q);
+        if (snip) {
+          const snipEl = document.createElement('div');
+          snipEl.className = 'site-search-snippet';
+          snipEl.textContent = snip;
+          a.appendChild(snipEl);
+        }
+        resultsBox.appendChild(a);
+      }
+    }
+    resultsBox.hidden = false;
+  };
+
+  input.addEventListener('focus', () => {
+    loadIndex().then(() => {
+      if (input.value.trim().length >= 2) renderResults(input.value);
+    });
+  });
+
+  input.addEventListener('input', () => {
+    loadIndex().then(() => renderResults(input.value));
+  });
+
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      resultsBox.hidden = true;
+      input.blur();
+    } else if (e.key === 'Enter') {
+      const first = resultsBox.querySelector('.site-search-item');
+      if (first) {
+        e.preventDefault();
+        window.location.href = first.getAttribute('href');
+      }
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!wrap.contains(e.target)) {
+      resultsBox.hidden = true;
+    }
+  });
+})();
