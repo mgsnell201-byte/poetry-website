@@ -1,5 +1,22 @@
 The Joke Returned
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I started my teaching day like all the others—
 jogging the track as a warm-up to the classroom.
 
@@ -76,3 +93,6 @@ with your one wild and listening life,
 when someone loves you
 in a language
 you have not yet learned to hear?
+
+---
+Author's Note:

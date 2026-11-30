@@ -1,5 +1,22 @@
 Mommy! Where did the stars go?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Last night she saw the stars for her first time—
 Those silver points that pierce the summer night
 Above our meadow where the fireflies
@@ -37,3 +54,6 @@ Tonight they'll wake and light their lamps again."
 She nods, content this simple truth feels right—
 How stars need rest behind the light of day
 To shine their brightest when the darkness falls.
+
+---
+Author's Note:

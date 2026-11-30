@@ -1,5 +1,22 @@
 Midnight Visitors
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In dead of night, a sound so near,
 Jolts me from slumber, gripped by fear.
 What spectral force now haunts these halls?
@@ -39,3 +56,6 @@ I chuckle at my foolish dread,
 The monsters were all in my head.
 For Halloween's true magic lies,
 In children's smiles and sparkling eyes.
+
+---
+Author's Note:

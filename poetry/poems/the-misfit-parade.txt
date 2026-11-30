@@ -1,5 +1,22 @@
 The Misfit Parade
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 A hum-hum-hums inside my chest,
 A radio that never rests.
 While briefcase people rush on by,
@@ -24,3 +41,6 @@ I wasn't lost, just out of place,
 Till creatures came and matched my pace.
 This wild-tribe found me by my sound—
 No map required to come around!
+
+---
+Author's Note:

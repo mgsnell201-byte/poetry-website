@@ -1,5 +1,22 @@
 A Minnow-t to Spare
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 A bait shop sign hung crooked and bright:
 "OUT TO LAUNCH," in paint gone thin and pale,
 And just below it, dozing in the light,
@@ -19,3 +36,6 @@ Then taped my little sign beneath him now.
 Below the dreamer, still as any stone;
 While "Out to Launch" hung crooked overhead,
 Two silly signs made mischief of their own.
+
+---
+Author's Note:

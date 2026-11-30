@@ -1,5 +1,22 @@
 For Franz Schrader, Who Mapped the Heights
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Have you stood where the fog
 wraps itself around the mountain,
 where stone rises through cloud
@@ -69,3 +86,6 @@ still teaching anyone who will listen
 that we belong to this world,
 river deep and mountain high,
 and it belongs to us.
+
+---
+Author's Note:

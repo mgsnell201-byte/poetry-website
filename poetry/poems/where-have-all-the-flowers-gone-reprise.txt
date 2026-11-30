@@ -1,5 +1,22 @@
 Where Have All the Flowers Gone (Reprise)
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I remember the Kingston Trio asking
 "where all the flowers gone,"
 which seemed like a reasonable question at the time,
@@ -66,3 +83,6 @@ maybe you, maybe me—
 to finally bend down,
 brush off the dust,
 and remember what it was for.
+
+---
+Author's Note:

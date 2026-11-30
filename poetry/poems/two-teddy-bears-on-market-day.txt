@@ -1,5 +1,22 @@
 Two Teddy Bears on Market Day
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 You know how sometimes you look out the window
 and the ordinary street has decided to be ridiculous
 just for a moment, as if life got tired of being itself
@@ -60,3 +77,6 @@ Maybe that's why they look so content,
 so quietly amused at the whole arrangement.
 They know the village provides the setting,
 and they provide the heart that carries it home.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Unveiling Truth
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In the mirror, I saw a stranger, shrouded in layers of doubt,
 A silhouette wrapped in expectation, of a life to figure out.
 I wore masks like a second skin, painted smiles on their face,
@@ -39,3 +56,6 @@ In the echo of my laughter, in the strength of my embrace,
 I found the beauty of my essence, the truth of my place.
 No longer defined by illusions, or what others believe,
 In the journey of becoming me, I’ve learned to truly see.
+
+---
+Author's Note:

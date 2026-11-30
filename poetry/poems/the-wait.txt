@@ -1,5 +1,22 @@
 The Wait
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In line we stand, a common fate,
 Our patience tested as we wait.
 A queue for coffee, bus, or bread,
@@ -24,3 +41,6 @@ Yet in this pause, a truth unfolds:
 We're more alike than stories told.
 In patience found, or patience lost,
 We share this wait, at any cost.
+
+---
+Author's Note:

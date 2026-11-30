@@ -1,5 +1,22 @@
 The Meeting
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I remember the coffee was terrible that morning,
 the kind that tastes like it's been sitting
 on the burner since dawn, which it probably had.
@@ -58,3 +75,6 @@ telling a joke that would make everyone laugh.
 
 I know this doesn't make it better.
 I'm just telling you what I remember.
+
+---
+Author's Note:

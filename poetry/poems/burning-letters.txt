@@ -1,5 +1,22 @@
 Burning Letters
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I write your name in gasoline,
 a matchstick love—wild, unclean.
 Each spark a word I shouldn’t say,
@@ -24,3 +41,6 @@ So take this ache, this twisted grace,
 the ghost of us I can’t erase.
 I’ll light no pyre, just one small spark—
 enough to see you in the dark.
+
+---
+Author's Note:

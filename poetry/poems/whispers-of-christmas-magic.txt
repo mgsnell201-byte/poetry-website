@@ -1,5 +1,22 @@
 Whispers of Christmas Magic
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In the land of winter's delight,
 A tiny faery spreads Christmas light.
 Her wings are sparkly, her hair so bright,
@@ -24,3 +41,6 @@ So if you look closely on Christmas night,
 You might just see her, a sparkling light.
 For the Christmas faery is here to say,
 "Merry Christmas, dear ones, in a magical way!"
+
+---
+Author's Note:

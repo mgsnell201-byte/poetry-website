@@ -1,5 +1,22 @@
 The Committee
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I watched them assemble at the glass—
 a tribunal of ducks, their orange beaks
 like stamps waiting to approve or deny
@@ -39,3 +56,6 @@ that pause where power shifts hands.
 Then my wife's voice from inside: "Honey,
 those are geese. The ducks are around back."
 I had been reporting to the wrong committee all along.
+
+---
+Author's Note:

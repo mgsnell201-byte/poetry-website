@@ -1,5 +1,22 @@
 Moon Jelly at Ebb Tide
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The ebb had drawn the bay out of itself.
 Boats leaned in the mud, their ropes slack,
 and under the pier the last of the day
@@ -34,3 +51,6 @@ Behind me, the flow began.
 Not day returning, not a pardon:
 the sea put its cold mouth
 to every footprint I had left.
+
+---
+Author's Note:

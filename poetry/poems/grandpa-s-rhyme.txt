@@ -1,5 +1,22 @@
 Grandpa's Rhyme
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In Grandpa's lap, on creaky chair,
 He'd weave a world with gentle flair.
 "Hickory, dickory, dock," his voice would chime,
@@ -34,3 +51,6 @@ For even though the mouse won't show,
 The time we shared, forever grows.
 And in that rhyme, so sweet and small,
 A love for stories, blooms for all.
+
+---
+Author's Note:

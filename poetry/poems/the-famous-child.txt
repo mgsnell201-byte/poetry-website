@@ -1,5 +1,22 @@
 The Famous Child
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 At every party they ask for her by name:
 e to the i pi, plus one, equals zero,
 five old strangers holding hands in a single line.
@@ -20,3 +37,6 @@ carrying this poem through the air to your phone.
 He doesn’t mind the spotlight going to his daughter.
 He only stopped once, at the angle of pi,
 long enough to make her, and then kept turning.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Autumn's Masquerade
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In my town, autumn lurks 'round every bend,
 A trickster god, making nature pretend.
 Old oaks dress in reds that'd make cardinals stare,
@@ -29,3 +46,6 @@ Days shrink like my socks fresh out of the dryer,
 As porch pumpkins flicker with mischievous fire.
 Autumn reigns now, in all its splendid glory,
 A beautiful disaster, telling summer's last story.
+
+---
+Author's Note:

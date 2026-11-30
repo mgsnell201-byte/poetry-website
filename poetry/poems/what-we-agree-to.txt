@@ -1,5 +1,22 @@
 What We Agree To
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I've been thinking about those two words lately,
 how they sound like the smallest possible answer
 to the largest possible question,
@@ -63,3 +80,6 @@ every time we come home to the same address,
 the same face across the table,
 the same answer to the same impossible question:
 yes, still, I do.
+
+---
+Author's Note:

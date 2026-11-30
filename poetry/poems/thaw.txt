@@ -1,5 +1,22 @@
 Thaw
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 This morning I walked down
 to the pond where the ice
 had pulled back from the banks,
@@ -46,3 +63,6 @@ The plum goes on
 offering its blossoms
 to the bees, to the wind,
 to whatever comes.
+
+---
+Author's Note:

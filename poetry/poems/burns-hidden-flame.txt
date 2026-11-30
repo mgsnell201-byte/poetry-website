@@ -1,5 +1,22 @@
 Burns' Hidden Flame
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Where sun-kissed ewes roam heather's lilac waves,
 Burns croons of barley, whispers love it craves.
 His heart, a stag scarred by a feathered sting,
@@ -19,3 +36,6 @@ So raise a toast, let bagpipes wail and soar,
 His songs, a tapestry of sun and winter's roar.
 For in that guise, a hidden ember glows,
 A whispering secret twilight only knows.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Looking Up 'Collective
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I was sitting at my desk this morning,
 my coffee going cold in its mug,
 when I decided to look up the word
@@ -33,3 +50,6 @@ is just our way of trying
 to organize the chaos,
 of giving names to the mystery
 of things moving together.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Highland Cow Who Guarded Clouds
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 A shaggy cow of clan and cloud,
 she hums through Highland wind and sun,
 her fiery coat proclaims out loud
@@ -24,3 +41,6 @@ Now tourists snap her gentle grin,
 our hairy hilltop mascot, wow—
 they call her “fluffalo of tin,”
 but she just guards the sky. And cows.
+
+---
+Author's Note:

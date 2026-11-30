@@ -1,5 +1,22 @@
 The Fly on the Wall
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I noticed a fly on the wall this morning,
 a speck of black jitter buzzing faintly,
 parked above the bookshelf, near a lamp
@@ -29,3 +46,6 @@ searching for meaning in a spill of ink.
 It’s almost noble, this fly’s patient gaze,
 making me wonder if I’m the one
 who’s been buzzing in circles all along.
+
+---
+Author's Note:

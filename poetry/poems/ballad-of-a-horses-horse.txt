@@ -1,5 +1,22 @@
 Ballad of a Horses Horse
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Dust devils whirled, his halo shone,
 Young Jim on sun-baked earth alone.
 Old Caballo, eyes like flame,
@@ -29,3 +46,6 @@ He'd spin the devil, light as quail,
 Then wink, "See, even fire can fail."
 So next time eyes like embers glow,
 Remember Jim, where wild hearts flow.
+
+---
+Author's Note:

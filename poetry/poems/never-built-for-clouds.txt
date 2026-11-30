@@ -1,5 +1,22 @@
 Never Built for Clouds
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 They cut the strings the year the soldiers came,
 Hung the hollow frame above the hall.
 Said a people with no music left to play
@@ -88,3 +105,6 @@ The hand beside the bed,
 One harp, a thousand doors,
 And every one of them said:
 Stay a little longer.
+
+---
+Author's Note:

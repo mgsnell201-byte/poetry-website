@@ -1,5 +1,22 @@
 Matilda's Climb
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Matilda climbed to find out WHY
 The grown-ups all forgot to fly,
 Why everyone just stayed below
@@ -29,3 +46,6 @@ The Giant smiled. "Then you're not small.
 The only ones who truly fall
 Are those who never leave the ground.
 Keep climbing, kid. That's how you're found."
+
+---
+Author's Note:

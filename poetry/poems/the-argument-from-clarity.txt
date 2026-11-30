@@ -1,5 +1,22 @@
 The Argument from Clarity
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 He trusts in facts: each measured, weighed,
 sorted by use, filed in neat rows.
 His world stands square, its corners true,
@@ -24,3 +41,6 @@ We meet at dusk, that border hour,
 and neither speaks. The briar stirs.
 His certainty, my doubt—both thorns.
 Both bleed. And neither of us errs.
+
+---
+Author's Note:

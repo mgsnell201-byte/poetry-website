@@ -1,5 +1,22 @@
 Lunar Serenade
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Midnight's hush, where shadows play,
 I lift my bow, begin to sway.
 The moon ascends, my only queen,
@@ -44,3 +61,6 @@ In  silence, strings grow still;
 The last notes floating on night's chill.
 F and E, a soft goodbye,
 Until tomorrow's lullaby.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Strange Familiar Room
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I think it was a Friday when I first noticed
 I had wandered off the map of myself
 and into some unmarked territory
@@ -45,3 +62,6 @@ which is a bit like waiting for your shadow
 to come around the corner and apologize
 for following you all these years
 without introducing itself properly.
+
+---
+Author's Note:

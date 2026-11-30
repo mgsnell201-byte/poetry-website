@@ -1,5 +1,22 @@
 A  Lifeline
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Hope is a flame that flickers in the dark
 A spark that refuses to be extinguished
 
@@ -23,3 +40,6 @@ But sometimes, in the darkest of nights
 It's the soft whisper of a friend's voice
 
 The gentle touch that soothes our souls
+
+---
+Author's Note:

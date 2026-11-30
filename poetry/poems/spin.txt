@@ -1,5 +1,22 @@
 Spin
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The spider spins her silken thread,
 The weaver spins the wool to twine,
 The child's red top spins on its head
@@ -29,3 +46,6 @@ So when you say "spin," which one is meant:
 The thread, the lie, the plane's last fall?
 One word, a hundred ways it's bent,
 And now my head spins most of all.
+
+---
+Author's Note:

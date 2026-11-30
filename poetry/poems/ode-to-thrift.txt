@@ -1,5 +1,22 @@
 Ode To Thrift
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In the heart of simplicity, dwells a subtle art,
 Thrifty by nature's choice, not burdened with excess cart.
 Each dollar earned and saved with care,
@@ -29,3 +46,6 @@ So here lies thy hymn thrifty through every line:
 Cherishing the unpretentious quietly divine!
 Effulgence permeating all dimensions thick & thin —
 Praise on thee ' Thrift’, our modest winsome kin!
+
+---
+Author's Note:

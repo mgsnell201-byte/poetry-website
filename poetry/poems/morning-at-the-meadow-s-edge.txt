@@ -1,5 +1,22 @@
 Morning at the Meadow's Edge
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The light was breaking through the pines
 when a deer and a fawn stood just beyond
 the clearing where I'd stopped to watch
@@ -35,3 +52,6 @@ grateful for what I'd been given:
 this one morning, this brief meeting,
 this reminder that we are not alone
 in our fumbling toward beauty.
+
+---
+Author's Note:

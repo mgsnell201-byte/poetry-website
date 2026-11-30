@@ -1,5 +1,22 @@
 Elegy for the Wolf
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I have seen the river where you drank
 the stone is still there
 the stone does not know you are gone
@@ -35,3 +52,6 @@ I have come to say your name
 here at the river
 where no one is left
 to hear it
+
+---
+Author's Note:

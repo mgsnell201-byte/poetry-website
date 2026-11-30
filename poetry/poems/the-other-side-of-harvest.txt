@@ -1,5 +1,22 @@
 The Other Side of Harvest
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In maple-red autumn, we opened our arms,
 With gifts of corn, and stories to tell.
 The rivers and roots, our sacred lands,
@@ -19,3 +36,6 @@ We set a feast, a bond to mend,
 You ate our gifts with fleeting grace,
 Then seized the lives we could not defend—
 Our blood, our earth, our rightful place.
+
+---
+Author's Note:

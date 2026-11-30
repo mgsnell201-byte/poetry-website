@@ -1,5 +1,22 @@
 Unashamed
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 This morning I was thinking about my neighbor
 who waters his roses every evening at six,
 how we wave to each other across the fence,
@@ -76,3 +93,6 @@ just maybe, there's room enough
 in this universe for both of us to be right
 about what matters most,
 even if we never agree on what that is.
+
+---
+Author's Note:

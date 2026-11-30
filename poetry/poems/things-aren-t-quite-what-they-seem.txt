@@ -1,5 +1,22 @@
 Things Aren't Quite What They Seem
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 There once was a pigeon named Pete,
 Who thought he had hooves on his feet.
 He’d gallop and neigh,
@@ -29,3 +46,6 @@ Flew high, leaving all doubt and fear.
 He’d still sometimes prance,
 Given half a chance,
 But now he knew he belonged here.
+
+---
+Author's Note:

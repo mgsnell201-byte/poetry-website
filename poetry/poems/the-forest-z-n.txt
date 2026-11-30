@@ -1,5 +1,22 @@
 The Forest Zână
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I met a princess in the wood,
 barefoot where the tall trees stood.
 Her eyes so wide with won-der-ment,
@@ -24,3 +41,6 @@ I watched her dance on moss and stone,
 this princess-witch who called woods home.
 Then off she twirled through dappled shine—
 a magic moment, briefly mine.
+
+---
+Author's Note:

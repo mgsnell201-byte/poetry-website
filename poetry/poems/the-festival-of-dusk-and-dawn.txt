@@ -1,5 +1,22 @@
 The Festival of Dusk and Dawn
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The sun dips,
 a Holi maestro spilling its palette,
 saffron cascading,
@@ -40,3 +57,6 @@ vibrant to serene,
 a Holi sky where day and night entwine,
 each shade a celebration,
 each glow a gift.
+
+---
+Author's Note:

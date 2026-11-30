@@ -1,5 +1,22 @@
 Didn't I Love You Before?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Didn't I love you before—
 when you were stumbling through your own life
 like a young deer through brambles,
@@ -43,3 +60,6 @@ I love you now, still becoming.
 The world doesn't ask the oak
 to be finished growing.
 Why should we ask it of each other?
+
+---
+Author's Note:

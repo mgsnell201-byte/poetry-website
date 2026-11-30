@@ -1,5 +1,22 @@
 Transparent
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 What are transparent poems?
 are they the ones you can see right through
 like the parents who aren't there anymore—
@@ -54,3 +71,6 @@ isn't about being invisible,
 but about becoming a window
 through which someone else might see
 what's on the other side of being here at all?
+
+---
+Author's Note:

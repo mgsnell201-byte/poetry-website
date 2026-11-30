@@ -1,5 +1,22 @@
 Santa's Audit
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I want you to imagine Santa Claus
 perched on the roof of Henderson & Associates Tax Services,
 his sleigh tilted across the shingles,
@@ -22,3 +39,6 @@ and "failure to report livestock depreciation."
 So here's the perfect marriage of necessity and revenge—
 the chimney that usually receives gifts
 receiving instead a different kind of delivery.
+
+---
+Author's Note:

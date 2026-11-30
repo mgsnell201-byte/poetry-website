@@ -1,5 +1,22 @@
 Supper for One
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The tap runs brackish for a minute,
 the color of weak tea, then clears.
 I boil a turnip, since it was there,
@@ -25,3 +42,6 @@ and how tonight I tightened it.
 I open it and close it twice.
 Inside, a thimble, and in the thimble
 your molar, which the dentist said was mine to keep.
+
+---
+Author's Note:

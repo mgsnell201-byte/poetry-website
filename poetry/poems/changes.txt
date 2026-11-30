@@ -1,5 +1,22 @@
 Changes
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I did not know I was waiting,
 which is the purest form of waiting,
 the kind that has no clock to watch,
@@ -54,3 +71,6 @@ enormous and available,
 
 and I am almost ready
 to find out what I think about that.
+
+---
+Author's Note:

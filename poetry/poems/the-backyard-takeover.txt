@@ -1,5 +1,22 @@
 The Backyard Takeover
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 This morning I noticed the fence leaning,
 a tired spine under the weight of years,
 its wooden slats splintered, soft as my knees
@@ -27,3 +44,6 @@ not read. Yet the vines keep climbing the shed,
 their leaves a bright defiance against rust.
 Maybe that’s the trick—not to fight the green,
 but to let it grow, wild, over my bones.
+
+---
+Author's Note:

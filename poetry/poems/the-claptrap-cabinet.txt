@@ -1,5 +1,22 @@
 The Claptrap Cabinet
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In the dusty corner of my grandmother's attic stands
 A peculiar contraption she calls the Claptrap—
 Not filled with empty words or pompous plans,
@@ -49,3 +66,6 @@ Into the very thing its name suggests:
 Empty noise that masquerades as gold.
 But in that attic cabinet rests
 The truest story ever told.
+
+---
+Author's Note:

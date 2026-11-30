@@ -1,5 +1,22 @@
 Assume
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I've been thinking about how fragile they are,
 these moments we believe are made of something solid—
 the last time I carried my daughter upstairs,
@@ -106,3 +123,6 @@ something made of crystal,
 something that will break,
 something already breaking
 even as I hold it.
+
+---
+Author's Note:

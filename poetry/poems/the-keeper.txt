@@ -1,5 +1,22 @@
 The Keeper
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 They told me, "Put away your childish things,"
 So I packed the wonder up in reasoned, tidy boxes.
 I learned the weight of words, the chill that silence brings,
@@ -39,3 +56,6 @@ I am not old, not young, but something in between—
 A keeper of the key, who never lost the door.
 The world is serious, brittle, sharp, and keen,
 And I love it all so fiercely, now, much more than before.
+
+---
+Author's Note:

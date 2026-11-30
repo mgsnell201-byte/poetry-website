@@ -1,5 +1,22 @@
 The Kitchen That Wasn’t There
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was back in my mother's old kitchen,
 the one from before the remodel,
 before she died, before any of that—
@@ -50,3 +67,6 @@ and all I can think about
 is how carefully we lined up those corners,
 how we both knew exactly what we were doing
 and never said a word about it.
+
+---
+Author's Note:

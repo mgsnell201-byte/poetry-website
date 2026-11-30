@@ -1,5 +1,22 @@
 Whispers of the Witching Hour
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 At the midnight hour when shadows dance,
 And jack-o'-lanterns cast their glance,
 I found you standing 'neath the harvest moon,
@@ -34,3 +51,6 @@ For love ignited under guise,
 Like autumn stars in evening skies.
 When midnight skies on Halloween,
 Two hearts unveiled what love does mean.
+
+---
+Author's Note:

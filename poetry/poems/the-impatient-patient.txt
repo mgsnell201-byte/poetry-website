@@ -1,5 +1,22 @@
 The Impatient Patient
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I have been sitting in this waiting room so long
 I have memorized the fish in the aquarium—
 there are seven, though one hides behind the plastic castle
@@ -38,3 +55,6 @@ and all you need is for someone to call your name,
 to open the door and wave you through
 into the rest of your life, which has been delayed
 but is surely, surely about to begin.
+
+---
+Author's Note:

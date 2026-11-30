@@ -1,5 +1,22 @@
 Whispers from the Heart
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 If you could hear me in your dreams, it wouldn't be a roar,
 No trumpet blast, no crashing waves that pound upon the shore.
 It wouldn't be a shout, no whispered plea, no siren's call,
@@ -29,3 +46,6 @@ So if you listen closely, in the hush where dreams unfold,
 You'll hear my heart speak volumes, more precious than pure gold.
 For in the quiet symphony of sleep, where secrets gently bloom,
 My love finds voice, a whispered song, just waiting for your room.
+
+---
+Author's Note:

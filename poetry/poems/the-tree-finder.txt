@@ -1,5 +1,22 @@
 The Tree Finder
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 He found it leaning against a dumpster
 behind the strip mall on Fourth Street—
 a Charlie Brown tree if there ever was one,
@@ -61,3 +78,6 @@ and the tree would go back to being trash,
 but tonight—tonight it was theirs,
 crooked and impossible and somehow
 still reaching up toward the light.
+
+---
+Author's Note:

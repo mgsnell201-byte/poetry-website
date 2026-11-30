@@ -1,5 +1,22 @@
 Autumn's Last Breath
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 As Nature's final dance begins to fade,
 Golden leaves surrender to the ground.
 Summer's warmth is lost, and Winter's shade,
@@ -19,3 +36,6 @@ And when Spring's warmth awakens the morning air,
 The trees regain their vibrancy, and new life begins,
 Their green leaves unfurl, with a vibrant flair,
 And flowers bloom, surrounded by warmth and gentle winds within.
+
+---
+Author's Note:

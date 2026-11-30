@@ -1,5 +1,22 @@
 My Precious
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 For years I called my daughter this
 at bedtime, at the breakfast table,
 over the phone when she was away at camp,
@@ -36,3 +53,6 @@ from the outside—hunched, obsessive,
 its small treasure clutched
 against a world that is only
 trying to take it back.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Living Poem
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Underneath a sapphire sky,
 Where the swift birds freely roam.
 Beyond thick leaves, with cicadas' sighs-walls,
@@ -19,3 +36,6 @@ Observe dear Earth’s eternal reel
 Unbound is nature's humble tome:
 In serene silence we unveil
 The beauty of her living poem.
+
+---
+Author's Note:

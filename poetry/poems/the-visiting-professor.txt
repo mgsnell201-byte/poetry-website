@@ -1,5 +1,22 @@
 The Visiting Professor
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I like to think of hate as a substitute teacher
 who shows up one morning unannounced,
 wearing a rumpled suit and carrying a briefcase
@@ -39,3 +56,6 @@ why they feel the way they do.
 And hate, adjusting his glasses, smiling,
 says of course, of course, pulls up a desk,
 and begins the lesson again from the beginning.
+
+---
+Author's Note:

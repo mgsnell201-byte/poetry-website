@@ -1,5 +1,22 @@
 Lost Without a Trace
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 His memory deceives him, his recollection gone.
 He wakes in the shadows, though it’s truly dawn.
 A women's soft voice asks, “How are you today?”
@@ -14,3 +31,6 @@ He can no longer join his waning life,
 He can't remember is family and wife.
 He dwells in a house unfamiliar to him,
 Without hope of ever belonging again.
+
+---
+Author's Note:

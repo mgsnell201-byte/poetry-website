@@ -1,5 +1,22 @@
 The Dance of Leaves
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 As autumn whispers, leaves drift down,
 Embracing earth, their cozy bed,
 In the cool air, they wear a crown,
@@ -24,3 +41,6 @@ And evening whispers to wood piled high,
 A fire’s soft glow, a flickering gaze,
 Longing for warmth beneath the sky,
 As the quiet night fills the world with haze.
+
+---
+Author's Note:

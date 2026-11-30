@@ -1,5 +1,22 @@
 Father Frost's Snow-White Crew
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Old Father Frost said, "Listen here,
 I'm gatherin' polar bears and deer,
 the snowy owls with feathers white,
@@ -29,3 +46,6 @@ Poor Father Frost just stood and glared,
 his snow-white army up and scared.
 But winter came on time, you see—
 it never needed them. Or he.
+
+---
+Author's Note:

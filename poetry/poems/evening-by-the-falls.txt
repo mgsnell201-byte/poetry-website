@@ -1,5 +1,22 @@
 Evening by the Falls
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The water tumbles hard from cragged stone,
 A boy, alone, I stand where mist ascends,
 The evening light through spruce and pine is thrown,
@@ -24,3 +41,6 @@ I pause, my heart half-caught by what I see—
 The fleeting gleam, the mist, the endless sound.
 To wander free or turn back sensibly?
 The falls don’t care which path my feet have found.
+
+---
+Author's Note:

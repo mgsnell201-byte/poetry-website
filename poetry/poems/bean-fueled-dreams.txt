@@ -1,5 +1,22 @@
 Bean-Fueled Dreams
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Old Wilbur found a farmer’s stash—
 A tin of beans (the "Explosive" batch).
 He scarfed them down with glee, then WHOOMP—
@@ -19,3 +36,6 @@ Now Wilbur’s banned from legumes (sigh),
 But winks: *"Next time? I’m trying rye.
 And maybe jet packs." (Lesson learned:
 All flights need thrust—not beans returned.)
+
+---
+Author's Note:

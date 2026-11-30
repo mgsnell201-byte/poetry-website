@@ -1,5 +1,22 @@
 Skies Within Skies
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was sitting in a chair by the window
 with a cup of coffee and a book
 when I came across the line about the brain
@@ -66,3 +83,6 @@ than it has any business holding,
 until you can't tell anymore
 where the sky ends
 and the thinking begins.
+
+---
+Author's Note:

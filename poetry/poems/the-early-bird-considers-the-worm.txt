@@ -1,5 +1,22 @@
 The Early Bird Considers the Worm
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 They say the Dawn—rewards the Keen—
 But what of Those who slumber on?
 The Worm, unearthed before its Time,
@@ -19,3 +36,6 @@ To rise—or rest—what Wisdom says
 The Conqueror has won the Day?
 When Dawn breaks cold—and Beds are warm—
 I think I'd rather—stay.
+
+---
+Author's Note:

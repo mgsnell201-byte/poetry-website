@@ -1,5 +1,22 @@
 The Kitchen Window
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I was thinking about love again
 this morning, the way it refuses
 to stay in the places we assign it.
@@ -47,3 +64,6 @@ set it back exactly where you left it.
 Some things, I’ve learned,
 you don’t press too hard
 or they stop telling you the truth.
+
+---
+Author's Note:

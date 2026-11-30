@@ -1,5 +1,22 @@
 Parched
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I’ve stood out here for eighty years,
 With dust and beetles in my ears.
 The sky is blue, the sun is bright,
@@ -19,3 +36,6 @@ My rings are tight, my sap is thin,
 I want a supervisor in!
 I’ll stand here stiff and gnarled and gray,
 Until a storm comes through my way.
+
+---
+Author's Note:

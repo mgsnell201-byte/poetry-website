@@ -1,5 +1,22 @@
 The Space You Left
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I've stopped setting the table for two,
 though the salt shaker still stands
 where your hand would reach for it
@@ -46,3 +63,6 @@ They bloom as brightly
 as if you were still here to see them,
 which is how I know
 you are.
+
+---
+Author's Note:

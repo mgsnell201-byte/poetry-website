@@ -1,5 +1,22 @@
 Dusk on the Shore
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The ocean hums beneath the fading sun,
 Its waves roll in, unhurried, to the shore.
 The light is soft, a glow of amber flame,
@@ -27,3 +44,6 @@ Then dives back to the dark from which it came.
 
 The dusk grows deep, the world feels strange and wide.
 I turn for home, the salt still on my lips.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Morning Light
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The morning light is filtered through the blinds,
 a house of blueprints and of master plans.
 We polish up the edges of our minds
@@ -58,3 +75,6 @@ but we are walking underneath the sky.
 Day after day.
 Light.
 Just give us light.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Who Will Hear Our Cry?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 What secrets lie in mind's dark maze,
 Where wisdom sleeps through countless days?
 Which path among these twisted ways
@@ -49,3 +66,6 @@ When earthly voices fade away,
 And mortal wisdom fails to say,
 Could heaven's eternal, loving eyes
 Be watching as we seek reply?
+
+---
+Author's Note:

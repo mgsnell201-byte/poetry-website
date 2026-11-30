@@ -1,5 +1,22 @@
 The Ballad of Tie-Dye Max
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 He came in a van, a paisley haze,
 To find the field of Woodstock's craze.
 His ticket was lost, but he paid with a grin,
@@ -29,3 +46,6 @@ Now, when it’s mentioned, Max just sighs,
 A distant, hazy, fond surmise.
 "I swear I heard Jimi play…
 …or was that just the second day?"
+
+---
+Author's Note:

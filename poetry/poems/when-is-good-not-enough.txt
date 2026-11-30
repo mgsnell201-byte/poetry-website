@@ -1,5 +1,22 @@
 When Is Good Not Enough?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The candle flickers, dutiful and bright,
 but the night is a hungering throat—
 it swallows the glow like a miser’s coin,
@@ -24,3 +41,6 @@ Then comes the child with mud-streaked hands,
 offering a daisy, torn.
 The world, so vast, still stops to hold
 this good—enough, and more.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 A Light in the Shadows
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In every heart, there's a wound that's hard to hide,
 A scar that forms when love and trust divide.
 We've all been hurt, we've all been worn down too,
@@ -24,3 +41,6 @@ So let's hold on to this spark, this light that shines bright,
 Let it guide us through the darkness, into a brighter night.
 And though we'll stumble, though we'll fall to the ground
 May love's gentle whisper rise up all around.
+
+---
+Author's Note:

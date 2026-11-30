@@ -1,5 +1,22 @@
 The Unseen Jig
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I heard his coins go chime-a-ling,
 A metal-tinkle, jig-a-ring!
 His dancing feet went tap-tap-tap
@@ -26,3 +43,6 @@ So shut your eyes and hear the jig,
 The coin-clink-clatter, small and big.
 The leprechaun won't let you see—
 But touch and sound—those both are free!
+
+---
+Author's Note:

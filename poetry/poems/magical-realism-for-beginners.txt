@@ -1,5 +1,22 @@
 Magical Realism for Beginners
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The butterflies arrived the year García Márquez
 won the Nobel Prize, which was 1982,
 and they have not entirely left,
@@ -42,3 +59,6 @@ in the morning,
 before the ice melts,
 before anyone remembers
 they are supposed to be ordinary.
+
+---
+Author's Note:

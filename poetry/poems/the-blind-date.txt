@@ -1,5 +1,22 @@
 The Blind Date
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I have been thinking about the blind date,
 not the kind where two strangers meet
 in a coffee shop with sweaty palms and rehearsed anecdotes,
@@ -38,3 +55,6 @@ you'll remember it's there, waiting,
 and when you finally reach for it,
 you'll discover it knew all along
 exactly what it had to offer.
+
+---
+Author's Note:

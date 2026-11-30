@@ -1,5 +1,22 @@
 Winter Errand
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 A child walks the field's white edge
 in red coat and pointed cap,
 her pack weighted with something
@@ -115,3 +132,6 @@ this faithful crossing
 between what we've forgotten
 and what we most need
 to remember.
+
+---
+Author's Note:

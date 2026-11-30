@@ -1,5 +1,22 @@
 The Snowman's Metamorphosis
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In winter's chill, he stood so white,
 A snowman proud, a frosty sight.
 But as the warm sun graced the land,
@@ -24,3 +41,6 @@ So next you build a man of snow,
 Remember this tale and you'll know:
 Sometimes when spring melts winter's art,
 A snowman might just find his heart.
+
+---
+Author's Note:

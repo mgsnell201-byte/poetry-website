@@ -1,5 +1,22 @@
 Autumn's Whispers
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In the heart of the forest, where trees stand tall,
 A mystery unfolds, like a secret whispered through it all.
 The leaves, they seem to be talking, in hushed tones so low,
@@ -24,3 +41,6 @@ I'll take my time, and savor the scene,
 As the sun sets low, and the leaves rustle with an autumnal dream.
 The colors burning bright, like embers in the night,
 Fueled by secrets, whispered through the forest's ancient light.
+
+---
+Author's Note:

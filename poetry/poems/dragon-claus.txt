@@ -1,5 +1,22 @@
 Dragon Claus
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Old Santa Claus woke up and sneezed,
 his nose was red, his throat was squeezed,
 "I'm sick!" he cried, "I'm cold! Achoo!
@@ -24,3 +41,6 @@ The kids all cheered as down he flew,
 and softly landed on the ground.
 Beside the tree, what met his view?
 Cookies—toasted  perfectly brown!
+
+---
+Author's Note:

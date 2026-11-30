@@ -1,5 +1,22 @@
 The Stain of White
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In shades of gray where choices dwell,
 We cloak our lies as "kind" or "well,"
 But paint them how we will, they stay—
@@ -34,3 +51,6 @@ So stand where light and shadows meet,
 And choose the words that burn, not cheat.
 For trust, once torn by "soft" disguise,
 Is trust that never heals—but lies.
+
+---
+Author's Note:

@@ -24,42 +24,296 @@ TAG_MAP = {
     "nature": "Nature & Seasons",
     "seasons": "Nature & Seasons",
     "nature & seasons": "Nature & Seasons",
+    "nature & seasons poems": "Nature & Seasons",
     "holiday": "Holidays & Celebrations",
     "holidays": "Holidays & Celebrations",
     "celebrations": "Holidays & Celebrations",
     "holidays & celebrations": "Holidays & Celebrations",
+    "christmas & holiday poems": "Holidays & Celebrations",
+    "christmas": "Holidays & Celebrations",
+    "halloween": "Holidays & Celebrations",
+    "childrens halloween": "Holidays & Celebrations",
+    "children's halloween": "Holidays & Celebrations",
+    "childrens halloween poems": "Holidays & Celebrations",
+    "children's halloween poems": "Holidays & Celebrations",
     "love": "Love & Longing",
     "longing": "Love & Longing",
     "love & longing": "Love & Longing",
+    "love & longing poems": "Love & Longing",
     "humor": "Humor & Wit",
     "wit": "Humor & Wit",
     "humor & wit": "Humor & Wit",
+    "funny & humorous poems": "Humor & Wit",
     "faith": "Faith & Reflection",
     "reflection": "Faith & Reflection",
     "faith & reflection": "Faith & Reflection",
+    "faith & reflection poems": "Faith & Reflection",
     "life": "Life & Memory",
     "memory": "Life & Memory",
     "life & memory": "Life & Memory",
+    "grief": "Life & Memory",
+    "loss": "Life & Memory",
+    "poems on grief & memory": "Life & Memory",
     "short": "Short Reads",
     "short reads": "Short Reads",
+    "short poems": "Short Reads",
 }
 
+RAW_COLLECTION_TAGS = {
+    "halloween": "childrens-halloween-poems",
+    "childrens halloween": "childrens-halloween-poems",
+    "children's halloween": "childrens-halloween-poems",
+    "childrens halloween poems": "childrens-halloween-poems",
+    "children's halloween poems": "childrens-halloween-poems",
+    "christmas": "christmas-poems",
+    "christmas & holiday poems": "christmas-poems",
+    "holiday": "christmas-poems",
+    "holidays & celebrations": "christmas-poems",
+    "funny & humorous poems": "funny-poems",
+    "humor & wit": "funny-poems",
+    "humor": "funny-poems",
+    "grief": "grief-and-memory-poems",
+    "loss": "grief-and-memory-poems",
+    "poems on grief & memory": "grief-and-memory-poems",
+    "love & longing poems": "love-poems",
+    "love & longing": "love-poems",
+    "love": "love-poems",
+    "faith & reflection poems": "faith-poems",
+    "faith & reflection": "faith-poems",
+    "faith": "faith-poems",
+    "nature & seasons poems": "nature-poems",
+    "nature & seasons": "nature-poems",
+    "nature": "nature-poems",
+    "short poems": "short-poems",
+    "short reads": "short-poems",
+    "short": "short-poems",
+}
 
-def parse_poem_text_and_tags(raw: str) -> tuple[str, list[str]]:
-    lines = raw.splitlines()
+HALLOWEEN_RX = re.compile(
+    r"\b(halloween|trick[- ]or[- ]treat|trick or tree-eat|ghoul|witch|witches|witching|witchfool|pumpkin|spooky|elfula|october 31st|hollow house)\b",
+    re.I,
+)
+CHRISTMAS_RX = re.compile(
+    r"\b(christmas|christmases|manger|santa|claus|bethlehem|yuletide|reindeer|humbug|christ.?s mass)\b",
+    re.I,
+)
+GRIEF_RX = re.compile(
+    r"\b(grief|mourn|mourning|funeral|grave|graves|coffin|widow|bereave|passed away|empty chair|empty rooms|long goodbye)\b",
+    re.I,
+)
+
+COLLECTIONS = [
+    {
+        "slug": "childrens-halloween-poems",
+        "title": "Children's Halloween Poems",
+        "short": "Halloween",
+        "meta_title": "Children's Halloween Poems | OsmoticPoet",
+        "description": "Fun, spooky, and kid-friendly Halloween poems by Marvin Snell (OsmoticPoet) — witches, ghosts, trick-or-treating, and October nights.",
+        "intro": "A collection of playful, spooky, and kid-friendly Halloween poems — from witches and ghosts to trick-or-treating adventures.",
+    },
+    {
+        "slug": "christmas-poems",
+        "title": "Christmas & Holiday Poems",
+        "short": "Christmas",
+        "meta_title": "Christmas & Holiday Poems | OsmoticPoet",
+        "description": "Heartfelt, reflective, and humorous Christmas and holiday poems by Marvin Snell (OsmoticPoet).",
+        "intro": "Christmas, winter, and holiday poems exploring quiet wonder, memory, family traditions, and seasonal humor.",
+    },
+    {
+        "slug": "funny-poems",
+        "title": "Funny & Humorous Poems",
+        "short": "Humor & Wit",
+        "meta_title": "Funny & Humorous Poems | OsmoticPoet",
+        "description": "Witty, lighthearted, and satirical poems about everyday life by Marvin Snell (OsmoticPoet).",
+        "intro": "Lighthearted verse, wordplay, and dry observations on everyday absurdities.",
+    },
+    {
+        "slug": "grief-and-memory-poems",
+        "title": "Poems on Grief & Memory",
+        "short": "Grief & Memory",
+        "meta_title": "Poems on Grief, Loss & Memory | OsmoticPoet",
+        "description": "Reflective poems on grief, loss, remembrance, and the quiet rooms we leave behind by Marvin Snell (OsmoticPoet).",
+        "intro": "Quiet, honest poems about loss, remembrance, and holding onto what endures after someone is gone.",
+    },
+    {
+        "slug": "love-poems",
+        "title": "Love & Longing Poems",
+        "short": "Love & Longing",
+        "meta_title": "Love & Longing Poems | OsmoticPoet",
+        "description": "Poems about love, devotion, longing, and quiet intimacy by Marvin Snell (OsmoticPoet).",
+        "intro": "Poems of devotion, longing, and the quiet moments that bind two lives together.",
+    },
+    {
+        "slug": "faith-poems",
+        "title": "Faith & Reflection Poems",
+        "short": "Faith & Reflection",
+        "meta_title": "Faith & Reflection Poems | OsmoticPoet",
+        "description": "Spiritual and contemplative poems on faith, prayer, doubt, and grace by Marvin Snell (OsmoticPoet).",
+        "intro": "Contemplative verse on faith, prayer, quiet doubt, and searching for grace.",
+    },
+    {
+        "slug": "nature-poems",
+        "title": "Nature & Seasons Poems",
+        "short": "Nature & Seasons",
+        "meta_title": "Nature & Seasons Poems | OsmoticPoet",
+        "description": "Poems inspired by nature, changing seasons, rivers, forests, and twilight skies by Marvin Snell (OsmoticPoet).",
+        "intro": "Verse rooted in the natural world — shifting seasons, quiet woods, and open skies.",
+    },
+    {
+        "slug": "short-poems",
+        "title": "Short Poems",
+        "short": "Short Reads",
+        "meta_title": "Short Poems & Quick Reads | OsmoticPoet",
+        "description": "Concise, memorable short poems you can read in under a minute by Marvin Snell (OsmoticPoet).",
+        "intro": "Brief, concentrated poems written to be read in a single quiet breath.",
+    },
+]
+
+
+def clean_snippet(body: str, max_len: int = 135) -> str:
+    text = " ".join(ln.strip() for ln in body.splitlines() if ln.strip())
+    if len(text) <= max_len:
+        return text
+    cut = text[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    return f"{cut}..."
+
+
+def get_poem_collections(stem: str, title: str, body: str, tags: list[str], raw_tags: list[str] | None = None) -> list[dict[str, str]]:
+    haystack = f"{stem.replace('-', ' ')} {title} {body}"
+    title_text = f"{stem.replace('-', ' ')} {title}"
+    matched: list[dict[str, str]] = []
+    explicit_slugs = {RAW_COLLECTION_TAGS[k] for k in (raw_tags or []) if k in RAW_COLLECTION_TAGS}
+
+    def add(slug: str) -> None:
+        c = next(col for col in COLLECTIONS if col["slug"] == slug)
+        if c not in matched:
+            matched.append(c)
+
+    if explicit_slugs:
+        for slug in explicit_slugs:
+            add(slug)
+        if "Short Reads" in tags:
+            add("short-poems")
+        return matched
+
+    if HALLOWEEN_RX.search(title_text) or len(HALLOWEEN_RX.findall(haystack)) >= 2:
+        add("childrens-halloween-poems")
+    if CHRISTMAS_RX.search(title_text) or len(CHRISTMAS_RX.findall(haystack)) >= 2:
+        add("christmas-poems")
+    if "Humor & Wit" in tags:
+        add("funny-poems")
+    if GRIEF_RX.search(title_text) or len(GRIEF_RX.findall(haystack)) >= 2:
+        add("grief-and-memory-poems")
+    if "Love & Longing" in tags:
+        add("love-poems")
+    if "Faith & Reflection" in tags:
+        add("faith-poems")
+    if "Nature & Seasons" in tags:
+        add("nature-poems")
+    if "Short Reads" in tags:
+        add("short-poems")
+    return matched
+
+
+def parse_poem_file(raw: str, default_title: str = "") -> tuple[str, bool, list[str], str, str]:
+    """Parse a template-format poem .txt into (title, has_tags_line, tags, body, inline_note)."""
+    lines = raw.strip().splitlines()
+    title = lines[0].strip() if lines else default_title
+    rest = lines[1:] if len(lines) > 1 else []
+
+    has_tags_line = False
     tags: list[str] = []
-    if len(lines) >= 2 and re.match(r"^\s*tags\s*:", lines[1], re.I):
-        tag_str = re.sub(r"^\s*tags\s*:\s*", "", lines[1], flags=re.I)
+    raw_tags: list[str] = []
+    if rest and re.match(r"^\s*tags\s*:", rest[0], re.I):
+        has_tags_line = True
+        tag_str = re.sub(r"^\s*tags\s*:\s*", "", rest[0], flags=re.I)
         for part in re.split(r"[,;|]+", tag_str):
             key = part.strip().lower()
+            if key:
+                raw_tags.append(key)
             if key in TAG_MAP and TAG_MAP[key] not in tags:
                 tags.append(TAG_MAP[key])
-        lines = [lines[0], *lines[2:]]
-    body_lines = [ln for ln in lines[1:] if ln.strip()]
-    if len(body_lines) <= 14 and "Short Reads" not in tags:
+        rest = rest[1:]
+
+    body_lines: list[str] = []
+    note_lines: list[str] = []
+    in_note = False
+    for ln in rest:
+        if ln.lstrip().startswith("#"):
+            continue
+        if not in_note and re.match(r"^\s*(categories|pills)\s*:\s*$", ln, re.I):
+            has_tags_line = True
+            continue
+        if not in_note:
+            chk = re.match(r"^\s*\[([^\]]*)\]\s*(.+?)\s*$", ln)
+            if chk:
+                has_tags_line = True
+                mark = chk.group(1).strip().lower()
+                if mark in ("x", "✓", "✔", "1", "yes"):
+                    key = chk.group(2).strip().lower()
+                    if key:
+                        raw_tags.append(key)
+                    if key in TAG_MAP and TAG_MAP[key] not in tags:
+                        tags.append(TAG_MAP[key])
+                continue
+        if not in_note and (re.match(r"^\s*---\s*$", ln) or re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I)):
+            in_note = True
+            if re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I):
+                after = re.sub(r"^\s*author'?s?\s*note\s*:\s*", "", ln, flags=re.I).strip()
+                if after:
+                    note_lines.append(after)
+            continue
+        if in_note:
+            if not note_lines and re.match(r"^\s*author'?s?\s*note\s*:", ln, re.I):
+                after = re.sub(r"^\s*author'?s?\s*note\s*:\s*", "", ln, flags=re.I).strip()
+                if after:
+                    note_lines.append(after)
+            else:
+                note_lines.append(ln)
+        else:
+            body_lines.append(ln)
+
+    body = "\n".join(body_lines).strip()
+    non_empty_body = [ln for ln in body_lines if ln.strip()]
+    if len(non_empty_body) <= 14 and "Short Reads" not in tags:
         tags.append("Short Reads")
-    cleaned = "\n".join(lines).strip() + "\n"
-    return cleaned, tags
+    inline_note = "\n".join(note_lines).strip()
+    return title, has_tags_line, tags, body, inline_note
+
+
+def parse_raw_tags_from_text(raw: str) -> list[str]:
+    lines = raw.strip().splitlines()
+    out: list[str] = []
+    if len(lines) >= 2 and re.match(r"^\s*tags\s*:", lines[1], re.I):
+        tag_str = re.sub(r"^\s*tags\s*:\s*", "", lines[1], flags=re.I)
+        out.extend(part.strip().lower() for part in re.split(r"[,;|]+", tag_str) if part.strip())
+    for ln in lines[1:]:
+        if re.match(r"^\s*---\s*$", ln):
+            break
+        chk = re.match(r"^\s*\[([^\]]*)\]\s*(.+?)\s*$", ln)
+        if chk and chk.group(1).strip().lower() in ("x", "✓", "✔", "1", "yes"):
+            out.append(chk.group(2).strip().lower())
+    return out
+
+
+def sync_poem_json(stem: str, tags: list[str]) -> None:
+    meta_path = POEMS_DATA / f"{stem}.json"
+    meta: dict[str, object] = {}
+    if meta_path.exists():
+        try:
+            loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                meta = loaded
+        except Exception:
+            pass
+    if "added_at" not in meta:
+        meta["added_at"] = time.time()
+    deduped = list(dict.fromkeys(tags))
+    if deduped:
+        meta["tags"] = deduped
+    elif "tags" in meta:
+        del meta["tags"]
+    meta_path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
 
 def title_from_stem(stem: str) -> str:
@@ -97,8 +351,8 @@ def process_inbox() -> int:
             continue
 
         raw_text = text_file.read_text(encoding="utf-8", errors="ignore")
-        cleaned_text, parsed_tags = parse_poem_text_and_tags(raw_text)
-        (POEMS_DATA / f"{stem}.txt").write_text(cleaned_text, encoding="utf-8")
+        _title, _has_tags, parsed_tags, _body, _note = parse_poem_file(raw_text, title_from_stem(stem))
+        (POEMS_DATA / f"{stem}.txt").write_text(raw_text.strip() + "\n", encoding="utf-8")
         shutil.move(str(text_file), str(PROCESSED / text_file.name))
 
         if "image" in files:
@@ -115,12 +369,7 @@ def process_inbox() -> int:
                 run_ffmpeg(["-i", str(aud), "-c:a", "libmp3lame", "-b:a", "192k", str(out_mp3)])
             shutil.move(str(aud), str(PROCESSED / aud.name))
 
-        meta: dict[str, object] = {"added_at": time.time()}
-        if parsed_tags:
-            meta["tags"] = parsed_tags
-        (POEMS_DATA / f"{stem}.json").write_text(
-            json.dumps(meta, indent=2), encoding="utf-8"
-        )
+        sync_poem_json(stem, parsed_tags)
         count += 1
 
     return count
@@ -146,6 +395,18 @@ def optimize_existing_pngs() -> None:
         jpg = IMAGES / f"{png.stem}.jpg"
         run_ffmpeg(["-i", str(png), "-vf", "scale='min(896,iw)':-2", "-q:v", "3", str(jpg)])
         shutil.move(str(png), str(originals / png.name))
+
+
+def format_note_html(raw_note: str) -> str:
+    paras = [p.strip() for p in re.split(r"\n\s*\n", raw_note.strip()) if p.strip()]
+    out = []
+    for p in paras:
+        esc = html.escape(" ".join(p.splitlines()))
+        esc = re.sub(r"\*(.+?)\*", r"<em>\1</em>", esc)
+        out.append(f'        <p style="margin: 0 0 14px; line-height: 1.7; color: var(--text);">{esc}</p>')
+    if out:
+        out[-1] = out[-1].replace("margin: 0 0 14px;", "margin: 0;")
+    return "\n".join(out)
 
 
 def get_poem_tags(stem: str) -> list[str]:
@@ -184,43 +445,73 @@ def write_poem_pages() -> list[tuple[str, str]]:
         return txt_files[stem].stat().st_mtime
 
     stems = sorted(txt_files.keys(), key=sort_key, reverse=True)
-    parsed: list[tuple[str, str, str]] = []
+    parsed: list[tuple[str, str, str, list[str], list[dict[str, str]], str]] = []
+    collection_map: dict[str, list[tuple[str, str]]] = {c["slug"]: [] for c in COLLECTIONS}
     for stem in stems:
         raw = txt_files[stem].read_text(encoding="utf-8").strip()
-        lines = raw.splitlines()
-        title = lines[0].strip() if lines else title_from_stem(stem)
-        body = "\n".join(lines[1:]).strip() if len(lines) > 1 else ""
-        parsed.append((stem, title, body))
+        title, has_tags_line, parsed_tags, body, inline_note = parse_poem_file(raw, title_from_stem(stem))
+        if has_tags_line:
+            sync_poem_json(stem, parsed_tags)
+            tags = parsed_tags
+        else:
+            tags = get_poem_tags(stem)
+        raw_tags = parse_raw_tags_from_text(raw)
+        cols = get_poem_collections(stem, title, body, tags, raw_tags)
+        for c in cols:
+            collection_map[c["slug"]].append((stem, title))
+        parsed.append((stem, title, body, tags, cols, inline_note))
 
     results: list[tuple[str, str]] = []
 
-    for idx, (stem, title, body) in enumerate(parsed):
+    for idx, (stem, title, body, tags, cols, inline_note) in enumerate(parsed):
         title_esc = html.escape(title)
         body_esc = html.escape(body)
         prev_poem = parsed[idx - 1] if idx > 0 else None
         next_poem = parsed[idx + 1] if idx + 1 < len(parsed) else None
         prev_nav = (
-            f'<a class="piece-nav-btn" href="{prev_poem[0]}.html" title="{html.escape(prev_poem[1])}">&larr; Previous Poem</a>'
+            f'<a class="piece-nav-btn" href="{prev_poem[0]}" title="{html.escape(prev_poem[1])}">&larr; Previous Poem</a>'
             if prev_poem
             else '<span class="piece-nav-btn is-disabled" aria-disabled="true">&larr; Previous Poem</span>'
         )
         next_nav = (
-            f'<a class="piece-nav-btn" href="{next_poem[0]}.html" title="{html.escape(next_poem[1])}">Next Poem &rarr;</a>'
+            f'<a class="piece-nav-btn" href="{next_poem[0]}" title="{html.escape(next_poem[1])}">Next Poem &rarr;</a>'
             if next_poem
             else '<span class="piece-nav-btn is-disabled" aria-disabled="true">Next Poem &rarr;</span>'
         )
-        snippet = " ".join(ln.strip() for ln in body.splitlines() if ln.strip())[:155]
-        desc_esc = html.escape(f"{title} — {snippet}" if snippet else f"{title} by OsmoticPoet")
+        note_path = POEMS_DATA / f"{stem}.note.txt"
+        raw_note = inline_note or (note_path.read_text(encoding="utf-8").strip() if note_path.exists() else "")
+        snippet = clean_snippet(body, 125)
+        primary_col = cols[0] if cols else None
+        if raw_note:
+            note_plain = re.sub(r"\*(.+?)\*", r"\1", " ".join(raw_note.splitlines()))
+            desc_raw = clean_snippet(note_plain, 155)
+        elif primary_col:
+            cand_title = f"{title} — {primary_col['short']} Poem | OsmoticPoet"
+            desc_raw = f"{title} — A {primary_col['short'].lower()} poem by OsmoticPoet. {snippet}" if snippet else f"{title} — A {primary_col['short'].lower()} poem by Marvin Snell (OsmoticPoet)."
+        else:
+            desc_raw = f"{title} — {snippet}" if snippet else f"{title} by Marvin Snell (OsmoticPoet)."
+
+        if primary_col:
+            cand_title = f"{title} — {primary_col['short']} Poem | OsmoticPoet"
+            page_title = cand_title if len(cand_title) <= 68 else f"{title} | OsmoticPoet"
+        else:
+            page_title = f"{title} | OsmoticPoet"
+        page_title_esc = html.escape(page_title)
+        desc_esc = html.escape(desc_raw[:160].rsplit(" ", 1)[0] if len(desc_raw) > 160 else desc_raw)
         cover = find_cover(stem, "../")
-        og_img = f"https://osmoticpoet.com/{cover.removeprefix('../')}" if cover else "https://osmoticpoet.com/assets/images/_poem-default.png" 
+        og_img = f"https://osmoticpoet.com/{cover.removeprefix('../')}" if cover else "https://osmoticpoet.com/assets/images/_poem-default.png"
         mp3_exists = (POEMS_DATA / f"{stem}.mp3").exists()
+        genres = [c["title"] for c in cols] or tags or ["Poetry"]
         ld_json = json.dumps({
             "@context": "https://schema.org",
             "@type": "CreativeWork",
             "name": title,
-            "url": f"https://osmoticpoet.com/poetry/{stem}.html",
+            "url": f"https://osmoticpoet.com/poetry/{stem}",
             "image": og_img,
-            "description": f"{title} — {snippet}" if snippet else f"{title} by OsmoticPoet",
+            "description": desc_raw[:160],
+            "inLanguage": "en",
+            "genre": genres,
+            "keywords": ", ".join(dict.fromkeys([*genres, *tags, "poetry", "poem"])),
             "author": {"@type": "Person", "name": "Marvin Snell", "alternateName": "OsmoticPoet"},
         }, ensure_ascii=False)
 
@@ -238,18 +529,57 @@ def write_poem_pages() -> list[tuple[str, str]]:
             <p class="audio-note">Audio reading slot ready for <code>poetry/poems/{stem}.mp3</code>.</p>
           </div>"""
 
+        theme_pills = ""
+        if cols:
+            links = "\n              ".join(
+                f'<a class="filter-pill" href="{c["slug"]}">{html.escape(c["title"])}</a>'
+                for c in cols
+            )
+            theme_pills = f'\n          <div class="filter-bar" style="margin: 18px 0 0;" aria-label="Poem collections">\n              {links}\n          </div>'
+
+        author_note_section = ""
+        if raw_note:
+            note_body = format_note_html(raw_note)
+            author_note_section = f"""
+    <section class="section" aria-label="Author's Note">
+      <div class="section-head">
+        <h2 class="section-title">Author&#x27;s Note</h2>
+      </div>
+      <div class="card">
+{note_body}
+      </div>
+    </section>
+"""
+
+        related_section = ""
+        if primary_col:
+            related_items = [(s, t) for s, t in collection_map[primary_col["slug"]] if s != stem][:3]
+            if related_items:
+                rel_cards = build_poem_cards(related_items, "../", "")
+                related_section = f"""
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">More {html.escape(primary_col["title"])}</h2>
+        <a class="section-link" href="{primary_col["slug"]}">View all &rarr;</a>
+      </div>
+      <div class="media-grid media-grid--compact">
+{rel_cards}
+      </div>
+    </section>
+"""
+
         page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title_esc} — OsmoticPoet</title>
+  <title>{page_title_esc}</title>
   <meta name="description" content="{desc_esc}">
-  <link rel="canonical" href="https://osmoticpoet.com/poetry/{stem}.html">
+  <link rel="canonical" href="https://osmoticpoet.com/poetry/{stem}">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="{title_esc} — OsmoticPoet">
+  <meta property="og:title" content="{page_title_esc}">
   <meta property="og:description" content="{desc_esc}">
-  <meta property="og:url" content="https://osmoticpoet.com/poetry/{stem}.html">
+  <meta property="og:url" content="https://osmoticpoet.com/poetry/{stem}">
   <meta property="og:image" content="{og_img}">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-48x48.png" sizes="48x48" type="image/png">
@@ -261,24 +591,24 @@ def write_poem_pages() -> list[tuple[str, str]]:
 <body>
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../">
         <img class="brand-logo" src="../assets/logo.svg" alt="" width="26" height="26" aria-hidden="true">
         <span>OsmoticPoet</span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation">Menu</button>
       <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="index.html" class="active">Poetry</a></li>
-        <li><a href="../music/index.html">Music</a></li>
-        <li><a href="../about/index.html">About</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../">Home</a></li>
+        <li><a href="./" class="active">Poetry</a></li>
+        <li><a href="../music/">Music</a></li>
+        <li><a href="../about/">About</a></li>
+          <li><a href="../privacy">Privacy</a></li>
       </ul>
     </div>
   </header>
 
   <main class="container">
     <section class="section">
-      <a class="breadcrumb" href="index.html">&larr; Previous page</a>
+      <a class="breadcrumb" href="./">&larr; Previous page</a>
       <div class="card piece-layout">
         <div class="piece-media">
 {img_html}
@@ -296,11 +626,11 @@ def write_poem_pages() -> list[tuple[str, str]]:
               {prev_nav}
               {next_nav}
             </nav>
-          </div>
+          </div>{theme_pills}
         </div>
       </div>
     </section>
-
+{author_note_section}{related_section}
     <section class="section" id="comments">
       <div class="section-head">
         <h2 class="section-title">Leave a Note</h2>
@@ -336,7 +666,7 @@ def write_poem_pages() -> list[tuple[str, str]]:
             <button class="btn btn-primary" type="submit">Send Comment</button>
             <span class="form-status" id="comment-status" aria-live="polite"></span>
           </div>
-          <p class="form-disclaimer">Your email is optional, used only to reply to your note, and never shared or added to any mailing list. Prefer not to use the form? Email <a href="mailto:marvin@osmoticpoet.com">marvin@osmoticpoet.com</a> directly. &middot; <a href="../privacy.html">Privacy Policy</a></p>
+          <p class="form-disclaimer">Your email is optional, used only to reply to your note, and never shared or added to any mailing list. Prefer not to use the form? Email <a href="mailto:marvin@osmoticpoet.com">marvin@osmoticpoet.com</a> directly. &middot; <a href="../privacy">Privacy Policy</a></p>
         </form>
       </div>
     </section>
@@ -350,11 +680,11 @@ def write_poem_pages() -> list[tuple[str, str]]:
       <div>
         <p class="footer-heading">Explore</p>
         <ul class="footer-links">
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../poetry/index.html">Poetry</a></li>
-          <li><a href="../music/index.html">Music</a></li>
-          <li><a href="../about/index.html">About</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../">Home</a></li>
+          <li><a href="../poetry/">Poetry</a></li>
+          <li><a href="../music/">Music</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../privacy">Privacy</a></li>
         </ul>
       </div>
     </footer>
@@ -367,7 +697,135 @@ def write_poem_pages() -> list[tuple[str, str]]:
         (POEMS_DIR / f"{stem}.html").write_text(page, encoding="utf-8")
         results.append((stem, title))
 
+    write_collection_pages(collection_map)
     return results
+
+
+def build_collections_bar(collection_map: dict[str, list[tuple[str, str]]]) -> str:
+    links = []
+    for col in COLLECTIONS:
+        count = len(collection_map.get(col["slug"], []))
+        if count:
+            links.append(
+                f'        <a class="filter-pill" href="{col["slug"]}">{html.escape(col["title"])} ({count})</a>'
+            )
+    return "\n".join(links)
+
+
+def write_collection_pages(collection_map: dict[str, list[tuple[str, str]]]) -> None:
+    for col in COLLECTIONS:
+        slug = col["slug"]
+        items = collection_map.get(slug, [])
+        if not items:
+            continue
+        title_esc = html.escape(col["title"])
+        meta_title_esc = html.escape(col["meta_title"])
+        desc_esc = html.escape(col["description"])
+        intro_esc = html.escape(col["intro"])
+        cards_html = build_poem_cards(items, "../", "")
+        other_links = "\n        ".join(
+            f'<a class="filter-pill" href="{c["slug"]}">{html.escape(c["title"])}</a>'
+            for c in COLLECTIONS
+            if c["slug"] != slug and collection_map.get(c["slug"])
+        )
+        ld_json = json.dumps({
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": col["title"],
+            "url": f"https://osmoticpoet.com/poetry/{slug}",
+            "description": col["description"],
+            "inLanguage": "en",
+            "author": {"@type": "Person", "name": "Marvin Snell", "alternateName": "OsmoticPoet"},
+        }, ensure_ascii=False)
+        page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{meta_title_esc}</title>
+  <meta name="description" content="{desc_esc}">
+  <link rel="canonical" href="https://osmoticpoet.com/poetry/{slug}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{meta_title_esc}">
+  <meta property="og:description" content="{desc_esc}">
+  <meta property="og:url" content="https://osmoticpoet.com/poetry/{slug}">
+  <meta property="og:image" content="https://osmoticpoet.com/assets/images/_poem-default.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-48x48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/styles.css?v=3">
+  <script type="application/ld+json">{ld_json}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="../">
+        <img class="brand-logo" src="../assets/logo.svg" alt="" width="26" height="26" aria-hidden="true">
+        <span>OsmoticPoet</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation">Menu</button>
+      <ul class="nav-links">
+        <li><a href="../">Home</a></li>
+        <li><a href="./" class="active">Poetry</a></li>
+        <li><a href="../music/">Music</a></li>
+        <li><a href="../about/">About</a></li>
+        <li><a href="../privacy">Privacy</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Poetry Collection &middot; {len(items)} Poems</span>
+      <h1>{title_esc}</h1>
+      <p class="hero-lead">{intro_esc}</p>
+      <div class="filter-bar" style="margin-top: 20px;" aria-label="Other poetry collections">
+        <a class="filter-pill" href="./">&larr; All Poems</a>
+        {other_links}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="media-grid media-grid--compact">
+{cards_html}
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <p class="footer-brand">OsmoticPoet</p>
+        <p class="footer-tagline">Words written for quiet hours, paired with sound.</p>
+        <span class="footer-copy">&copy; 2026 Marvin Snell (OsmoticPoet). All rights reserved.</span>
+      </div>
+      <div>
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="../">Home</a></li>
+          <li><a href="../poetry/">Poetry</a></li>
+          <li><a href="../music/">Music</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../privacy">Privacy</a></li>
+        </ul>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../js/main.js?v=5" defer></script>
+</body>
+</html>
+"""
+        (POEMS_DIR / f"{slug}.html").write_text(page, encoding="utf-8")
+
+    if (POEMS_DIR / "index.html").exists():
+        text = (POEMS_DIR / "index.html").read_text(encoding="utf-8")
+        if "<!-- COLLECTIONS_START -->" in text:
+            replace_section(
+                POEMS_DIR / "index.html",
+                "<!-- COLLECTIONS_START -->",
+                "<!-- COLLECTIONS_END -->",
+                build_collections_bar(collection_map),
+            )
 
 
 def build_poem_cards(items: list[tuple[str, str]], prefix: str, href_prefix: str, include_controls: bool = False) -> str:
@@ -387,7 +845,7 @@ def build_poem_cards(items: list[tuple[str, str]], prefix: str, href_prefix: str
             attrs = ""
             select_html = ""
         cards.append(
-            f"""        <a class="media-card" href="{href_prefix}{stem}.html"{attrs}>{select_html}{img_html}
+            f"""        <a class="media-card" href="{href_prefix}{stem}"{attrs}>{select_html}{img_html}
           <div class="media-card-body">
               <h3 class="media-card-title">{title_esc}</h3>
           </div>
@@ -403,12 +861,12 @@ def write_sitemap() -> None:
         f"{base}/poetry/",
         f"{base}/music/",
         f"{base}/about/",
-        f"{base}/privacy.html",
+        f"{base}/privacy",
     ]
     for folder in ("poetry", "music"):
         for p in sorted((ROOT / folder).glob("*.html")):
             if p.name != "index.html":
-                urls.append(f"{base}/{folder}/{p.name}")
+                urls.append(f"{base}/{folder}/{p.stem}")
     entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls)
     xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n'
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")

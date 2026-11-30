@@ -1,5 +1,22 @@
 Refreshed
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I walked the woods this morning after rain
 Had washed the summer's dust from every leaf
 And left the oaks glistening in light
@@ -44,3 +61,6 @@ Sometimes the path we take decides itself—
 Not by our will, but by the way we're bent
 By seasons we have weathered in our time,
 By walls we've built, and walls we've let decay.
+
+---
+Author's Note:

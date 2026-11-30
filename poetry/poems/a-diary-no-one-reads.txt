@@ -1,5 +1,22 @@
 A Diary No One Reads
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was the one you leaned against
 that August afternoon,
 your back settling into my bark
@@ -30,3 +47,6 @@ still wearing every one of my hundred and twenty rings
 like a diary no one reads—
 though everyone who sits down
 rests their hands right on the cover.
+
+---
+Author's Note:

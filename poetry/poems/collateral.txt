@@ -1,5 +1,22 @@
 Collateral
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The envelope’s white window holds a threat,
 a final number, bold and overdrawn.
 A sigh deflates the hollow in my chest—
@@ -39,3 +56,6 @@ for balance sheets or for a banker's gains.
 
 The cost was high, the brokenness is real,
 but even shattered glass can spark and heal.
+
+---
+Author's Note:

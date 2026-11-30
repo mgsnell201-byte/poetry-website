@@ -1,5 +1,22 @@
 The Teapot Taco
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 I'm a little taco chef, short and round,
 Sizzling in my kitchen, flavor-bound.
 When I get all fired up, I holler, "¡Qué bravura!"
@@ -14,3 +31,6 @@ I'm a little taco chef, yes it's true,
 Making tasty treasures just for you.
 With my little apron and chef hat cute,
 Every taco I make is an absolute hoot!
+
+---
+Author's Note:

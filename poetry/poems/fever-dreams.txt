@@ -1,5 +1,22 @@
 Fever Dreams
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The body hijacks its own blueprint,
 sends the blood down strange tributaries,
 temperature rising like a rebellious tide
@@ -36,3 +53,6 @@ of rest, of surrender,
 of letting the current carry you
 until you wash up, days later,
 on the familiar shore of yourself.
+
+---
+Author's Note:

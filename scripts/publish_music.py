@@ -376,12 +376,12 @@ def write_track_pages() -> list[str]:
         prev_stem = stems[idx - 1] if idx > 0 else None
         next_stem = stems[idx + 1] if idx + 1 < len(stems) else None
         prev_nav = (
-            f'<a class="piece-nav-btn" href="{prev_stem}.html" title="{html.escape(title_from_stem(prev_stem))}">&larr; Previous Track</a>'
+            f'<a class="piece-nav-btn" href="{prev_stem}" title="{html.escape(title_from_stem(prev_stem))}">&larr; Previous Track</a>'
             if prev_stem
             else '<span class="piece-nav-btn is-disabled" aria-disabled="true">&larr; Previous Track</span>'
         )
         next_nav = (
-            f'<a class="piece-nav-btn" href="{next_stem}.html" title="{html.escape(title_from_stem(next_stem))}">Next Track &rarr;</a>'
+            f'<a class="piece-nav-btn" href="{next_stem}" title="{html.escape(title_from_stem(next_stem))}">Next Track &rarr;</a>'
             if next_stem
             else '<span class="piece-nav-btn is-disabled" aria-disabled="true">Next Track &rarr;</span>'
         )
@@ -407,7 +407,7 @@ def write_track_pages() -> list[str]:
             "@context": "https://schema.org",
             "@type": "MusicRecording",
             "name": title,
-            "url": f"https://osmoticpoet.com/music/{stem}.html",
+            "url": f"https://osmoticpoet.com/music/{stem}",
             "image": og_img,
             "description": html.unescape(desc_esc),
             "byArtist": {"@type": "Person", "name": "Marvin Snell", "alternateName": "OsmoticPoet"},
@@ -442,11 +442,11 @@ def write_track_pages() -> list[str]:
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title_esc} — OsmoticPoet</title>
   <meta name="description" content="{desc_esc}">
-  <link rel="canonical" href="https://osmoticpoet.com/music/{stem}.html">
+  <link rel="canonical" href="https://osmoticpoet.com/music/{stem}">
   <meta property="og:type" content="music.song">
   <meta property="og:title" content="{title_esc} — OsmoticPoet">
   <meta property="og:description" content="{desc_esc}">
-  <meta property="og:url" content="https://osmoticpoet.com/music/{stem}.html">
+  <meta property="og:url" content="https://osmoticpoet.com/music/{stem}">
   <meta property="og:image" content="{og_img}">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/favicon-48x48.png" sizes="48x48" type="image/png">
@@ -458,24 +458,24 @@ def write_track_pages() -> list[str]:
 <body>
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="../index.html">
+      <a class="brand" href="../">
         <img class="brand-logo" src="../assets/logo.svg" alt="" width="26" height="26" aria-hidden="true">
         <span>OsmoticPoet</span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Toggle navigation">Menu</button>
       <ul class="nav-links">
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../poetry/index.html">Poetry</a></li>
-        <li><a href="index.html" class="active">Music</a></li>
-        <li><a href="../about/index.html">About</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../">Home</a></li>
+        <li><a href="../poetry/">Poetry</a></li>
+        <li><a href="./" class="active">Music</a></li>
+        <li><a href="../about/">About</a></li>
+          <li><a href="../privacy">Privacy</a></li>
       </ul>
     </div>
   </header>
 
   <main class="container">
     <section class="section">
-      <a class="breadcrumb" href="index.html">&larr; Previous page</a>
+      <a class="breadcrumb" href="./">&larr; Previous page</a>
       <div class="card piece-layout{' piece-layout--video' if yt_id else ''}">
         <div class="piece-media">
 {visual_html}
@@ -533,7 +533,7 @@ def write_track_pages() -> list[str]:
             <button class="btn btn-primary" type="submit">Send Comment</button>
             <span class="form-status" id="comment-status" aria-live="polite"></span>
           </div>
-          <p class="form-disclaimer">Your email is optional, used only to reply to your note, and never shared or added to any mailing list. Prefer not to use the form? Email <a href="mailto:marvin@osmoticpoet.com">marvin@osmoticpoet.com</a> directly. &middot; <a href="../privacy.html">Privacy Policy</a></p>
+          <p class="form-disclaimer">Your email is optional, used only to reply to your note, and never shared or added to any mailing list. Prefer not to use the form? Email <a href="mailto:marvin@osmoticpoet.com">marvin@osmoticpoet.com</a> directly. &middot; <a href="../privacy">Privacy Policy</a></p>
         </form>
       </div>
     </section>
@@ -547,11 +547,11 @@ def write_track_pages() -> list[str]:
       <div>
         <p class="footer-heading">Explore</p>
         <ul class="footer-links">
-          <li><a href="../index.html">Home</a></li>
-          <li><a href="../poetry/index.html">Poetry</a></li>
-          <li><a href="../music/index.html">Music</a></li>
-          <li><a href="../about/index.html">About</a></li>
-          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../">Home</a></li>
+          <li><a href="../poetry/">Poetry</a></li>
+          <li><a href="../music/">Music</a></li>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../privacy">Privacy</a></li>
         </ul>
       </div>
     </footer>
@@ -583,7 +583,7 @@ def build_track_cards(stems: list[str], prefix: str, href_prefix: str, include_c
             attrs = ""
             select_html = ""
         cards.append(
-            f"""        <a class="media-card" href="{href_prefix}{stem}.html"{attrs}>{select_html}{img_html}
+            f"""        <a class="media-card" href="{href_prefix}{stem}"{attrs}>{select_html}{img_html}
           <div class="media-card-body">
               <h3 class="media-card-title">{title}</h3>
           </div>
@@ -599,12 +599,12 @@ def write_sitemap() -> None:
         f"{base}/poetry/",
         f"{base}/music/",
         f"{base}/about/",
-        f"{base}/privacy.html",
+        f"{base}/privacy",
     ]
     for folder in ("poetry", "music"):
         for p in sorted((ROOT / folder).glob("*.html")):
             if p.name != "index.html":
-                urls.append(f"{base}/{folder}/{p.name}")
+                urls.append(f"{base}/{folder}/{p.stem}")
     entries = "\n".join(f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls)
     xml = f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{entries}\n</urlset>\n'
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")

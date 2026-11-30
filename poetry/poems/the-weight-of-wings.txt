@@ -1,5 +1,22 @@
 The Weight of Wings
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 They expect my pen to carve borders,
 to bleed ink into manifestos.
 But I long to trace the morning’s light
@@ -50,3 +67,6 @@ to write is to carry
 a homeland that no longer holds you,
 a verse that sings itself
 into silence.
+
+---
+Author's Note:

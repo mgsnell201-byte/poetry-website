@@ -1,5 +1,22 @@
 Fast Asleep
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I have been thinking about the phrase "fast asleep"
 and how it makes no sense,
 as if sleep were a kind of sprinting,
@@ -39,3 +56,6 @@ where the rest of us are still
 standing in line for a ticket,
 patting our pockets,
 not remembering which one holds the change.
+
+---
+Author's Note:

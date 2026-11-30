@@ -1,5 +1,22 @@
 Circuit
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Water pushes against my tail
 and I push back, stirring
 the only current in this sphere,
@@ -34,3 +51,6 @@ every single time.
 
 Three inches of water.
 Your palm, warm on the glass.
+
+---
+Author's Note:

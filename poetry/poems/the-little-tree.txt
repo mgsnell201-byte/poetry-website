@@ -1,5 +1,22 @@
 The Little Tree
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 She carried the seed in her pocket for three days
 before she found the right place to put it down,
 pressed it into the dark earth with her thumb,
@@ -43,3 +60,6 @@ to let go of what it had been
 to become what it would be.
 How it trusted the world enough to stand there,
 naked and unafraid, waiting for spring.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Unwitnessed World
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I have stood at the edge of the pond
 and watched the great blue heron
 fold herself into the last light,
@@ -57,3 +74,6 @@ and asks nothing of your seeing?
 What would it mean to trust
 that the world is full —
 even when your eyes find only dark?
+
+---
+Author's Note:

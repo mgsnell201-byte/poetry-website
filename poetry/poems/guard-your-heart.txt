@@ -1,5 +1,22 @@
 Guard Your Heart
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Based on Proverbs 4:23: "Above all the things that you guard, safeguard your heart, for out of it are the sources of life."
 
 In chambers deep where thoughts take flight,
@@ -31,3 +48,6 @@ Above all treasures, silver, gold,
 Above all riches you might win,
 Guard well the stories your heart holds,
 For life itself flows from within.
+
+---
+Author's Note:

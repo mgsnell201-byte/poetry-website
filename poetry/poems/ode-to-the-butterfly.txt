@@ -1,5 +1,22 @@
 Ode to the Butterfly
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Oh, fluttering whisper of painted sky,
 Dancing sunbeam, you float so high—
 A living petal, by zephyrs blown,
@@ -24,3 +41,6 @@ So drift, you flicker of soul set free,
 Proof that the earth still dreams in glee.
 The world sighs awe where’er you pass—
 Tiny masterpiece… on legs of glass.
+
+---
+Author's Note:

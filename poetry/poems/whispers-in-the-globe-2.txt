@@ -1,5 +1,22 @@
 Whispers in the Globe
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In a globe of glass, suspended high,
 A man of fear, with muffled sigh,
 Built his world, a fragile shell,
@@ -29,3 +46,6 @@ The wind picks up, a whisper near,
 He feels the walls, the shifting fear.
 Will he stay bound, or take the flight?
 The fragile orb hangs in the light.
+
+---
+Author's Note:

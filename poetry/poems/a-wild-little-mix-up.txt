@@ -1,5 +1,22 @@
 A Wild Little Mix-Up
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 A wild little wasp with a watermelon hat
 Attempted to waltz with a very wry cat.
 “I wish you would whistle,” the wasp told her friend,
@@ -19,3 +36,6 @@ They shared what was left, and the cat poured the tea.
 “One letter,” she said, “makes a new sort of me.
 But bring back the wild when we’ve finished this spread—
 I’d rather go dancing than toddle  to bed!”
+
+---
+Author's Note:

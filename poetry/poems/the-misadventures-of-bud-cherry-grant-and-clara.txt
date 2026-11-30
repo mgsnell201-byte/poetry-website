@@ -1,5 +1,22 @@
 The Misadventures of Bud, Cherry, Grant and Clara
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Young Bud was Weiser than the rest,
 he kept a fizzy brew in his vest.
 He hissed and foamed when the sun came near —
@@ -34,3 +51,6 @@ for Clara's colours travel far,
 from stool to sofa, seat to bar;
 and should her paint get smeared somewhere,
 you'll wear Bell's mark on your derriere!
+
+---
+Author's Note:

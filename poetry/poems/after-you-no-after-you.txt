@@ -1,5 +1,22 @@
 After You, No, After You
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Four small trick-or-treaters stood
 At the edge of a crooked wood,
 Where a gravel drive climbed up the hill
@@ -24,3 +41,6 @@ So there they stand as the daylight fades,
 Four small ghouls in their masquerades,
 Still insisting, “After you!”
 While the old house sighs, “Well, someone do.”
+
+---
+Author's Note:

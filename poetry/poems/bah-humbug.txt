@@ -1,5 +1,22 @@
 bah, humbug!
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The alarm clock rings – that fiendish thing,
 A modern torture, clear and true.
 My pillows mock the pain it brings,
@@ -29,3 +46,6 @@ But lo! The coffee pot doth steam...
 (Though transformation's not quite yet)
 Until that first sip I redeem,
 I curse this morning with regret!
+
+---
+Author's Note:

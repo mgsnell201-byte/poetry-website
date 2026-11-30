@@ -1,5 +1,22 @@
 Threshold
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[x] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I have been thinking about the word joy
 and how strange it is that we gave it to daughters—
 actual daughters, named it right onto them,
@@ -162,3 +179,6 @@ long before we had names for any of this,
 and will be doing
 long after the names
 are gone.
+
+---
+Author's Note:

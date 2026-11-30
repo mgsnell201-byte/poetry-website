@@ -1,5 +1,22 @@
 A Cliffside Walk
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The wind hums a sad song, a low and lonely wail,
 It tugs her frayed coat under a cold, pale moon’s veil.
 The path’s a thin line carved where the cliff’s edge falls,
@@ -42,3 +59,6 @@ Found, teetering on the edge, the fire to stay alive.
 
 She walks back from the precipice, slow but steady and sure,
 Carrying not the end, but a soul that will endure.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Chipmunk's Complaint
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Now WHY should I go out tonight
 When everything in here's just right?
 My green chair hugs me like a mitt,
@@ -19,3 +36,6 @@ But YOU say, "Chip, go climb a tree!
 Go scamper! Leap! Run wild and free!"
 Well, I say nuts to all of that—
 I'm staying here. And that is THAT.
+
+---
+Author's Note:

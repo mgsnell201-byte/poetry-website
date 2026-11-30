@@ -1,5 +1,22 @@
 The Gilded Labyrinth of Almost-Truth
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 There is a moment, thin as breath,
 When understanding meets its death—
 Not in the absence of the mind,
@@ -54,3 +71,6 @@ The moment comes, that razor's edge,
 When we step off wisdom's ledge
 Into the purple-tinted mist
 Where meaning can no longer exist.
+
+---
+Author's Note:

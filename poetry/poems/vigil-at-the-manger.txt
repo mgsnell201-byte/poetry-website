@@ -1,5 +1,22 @@
 Vigil at the Manger
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Beneath the window’s trembling light
 The hush of evening sways the air,
 Where hay and straw recall the night
@@ -19,3 +36,6 @@ He does not gallop far or flee;
 His freedom found in this small room;
 Against the dark he still might be—
 The spark that glows beyond the gloom.
+
+---
+Author's Note:

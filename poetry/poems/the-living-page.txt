@@ -1,5 +1,22 @@
 The Living Page
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 A butterfly, like a magic page,
 Danced where the meadow gently rolled,
 Each wing-flick turning nature's stage
@@ -24,3 +41,6 @@ Now when I spot a butterfly,
 I see that same enchanted page,
 Still writing tales as it glides by,
 A magic that defies each age.
+
+---
+Author's Note:

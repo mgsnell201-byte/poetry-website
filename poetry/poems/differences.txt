@@ -1,5 +1,22 @@
 Differences?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Between us there is a here and a there—
 but where is the where when we both start to stare?
 If I step toward you, am I a-go or a-come,
@@ -34,3 +51,6 @@ Call it you-coming-to-me, or me-going-to-you;
 call it a both-ways, two-ways, true-way view.
 Either way, as our near and our far coalesce,
 the distance between us goes out of business.
+
+---
+Author's Note:

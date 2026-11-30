@@ -1,5 +1,22 @@
 Fire of the Red Queen
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In the lands of the Iceni,
 Where the marshes meet the sky,
 Lived a queen of iron spirit,
@@ -37,3 +54,6 @@ They carved her name in no stone tablet,
 Built her no triumphant arch,
 But every red-haired daughter of this island,
 Still walks proud upon her march.
+
+---
+Author's Note:

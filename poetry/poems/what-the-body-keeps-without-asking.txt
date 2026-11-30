@@ -1,5 +1,22 @@
 What the Body Keeps Without Asking
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Mercy is not what you think.
 Not a dove released, not a judge’s pardon—
 it’s the way a streetlamp hums
@@ -27,3 +44,6 @@ They won’t answer.
 They’ve always been the echo
 and the voice
 shaping the same word.
+
+---
+Author's Note:

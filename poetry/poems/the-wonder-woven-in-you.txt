@@ -1,5 +1,22 @@
 The Wonder Woven in You
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 What spark resides in you, so bright,
 A glow that hums through years gone by?
 Your heart, a lamp in softest light,
@@ -14,3 +31,6 @@ Your breath, a breeze that lifts the morn,
 Ignites a flame no time can sway.
 Oh, you, with wonder softly born,
 You shine where memories hold their play.
+
+---
+Author's Note:

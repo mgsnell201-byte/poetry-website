@@ -1,5 +1,22 @@
 Say What?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Of course you can listen and not hear—
 I do it every morning when my wife
 tells me something important about her day
@@ -54,3 +71,6 @@ while we're a million miles away,
 standing in our own small rooms,
 listening to nothing but the echo
 of our own listening.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Torch That Fades
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In the dying embers of a fading light,
 Democracy's last breath whispers through the night,
 A once-vibrant flame, now flickers out of sight,
@@ -29,3 +46,6 @@ Let this requiem for democracy's passing be,
 A reminder of the power of freedom's legacy,
 Let us arise from the ashes of a dying dream,
 And rebuild the foundations of a freer future, once again.
+
+---
+Author's Note:

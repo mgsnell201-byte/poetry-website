@@ -1,5 +1,22 @@
 The Territory of Maybe
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 There is a country between
 the way you looked at me this morning—
 coffee steam rising, your eyes
@@ -43,3 +60,6 @@ our stubborn refusal
 to say what we mean
 when we still had time
 to mean it.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Harbor's Bounty
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Down by the weathered dock where seagulls call,
 In a tavern where the salty breezes fall,
 Creamy waves of white fill up my bowl,
@@ -29,3 +46,6 @@ The chowder house echoes with briny lore,
 This bowl of treasures from the ancient shore—
 Where sea and land dance on my thankful tongue,
 Clam chowder is my favorite one.
+
+---
+Author's Note:

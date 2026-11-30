@@ -1,5 +1,22 @@
 Bug's Big Night
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 For ages I've been slapped and swatted,
 chased from picnics, doors slam-shutted,
 rolled-up papers whacked my kin—
@@ -19,3 +36,6 @@ I land on cake, they shout "Hooray!",
 the band plays tunes in my own way—
 but wait—oh clever twist so sweet—
 they've lit the bug-zap light to greet!
+
+---
+Author's Note:

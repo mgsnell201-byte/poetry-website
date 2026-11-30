@@ -1,5 +1,22 @@
 The Unsinkable Pugs
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Upon the prow where once a girl
 Spread arms against the salt-cold air,
 And a boy behind her, steady, held
@@ -59,3 +76,6 @@ That even on the edge of doom,
 Where water waits and steel gives way,
 A little love can fill the room,
 And two small dogs can save the day.
+
+---
+Author's Note:

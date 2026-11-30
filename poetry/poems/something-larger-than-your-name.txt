@@ -1,5 +1,22 @@
 Something Larger Than Your Name
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I kneel at the tree line where light comes apart
 in the maple leaves, each one holding
 its own coin of gold before it lets go,
@@ -62,3 +79,6 @@ Kneel where something larger than your name walks past.
 Let the leaves land on your shoulders and stay there.
 Do not stand until the herd is gone
 and the light, too, has moved on without you.
+
+---
+Author's Note:

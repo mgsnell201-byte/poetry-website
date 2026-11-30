@@ -1,5 +1,22 @@
 Lamb-bent
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Between the dark and light,
 Between the day and night,
 The sky goes shimmer-soft,
@@ -43,3 +60,6 @@ Flicker-light,
 Shimmer-bright,
 Lamb-bent
 Through the night!
+
+---
+Author's Note:

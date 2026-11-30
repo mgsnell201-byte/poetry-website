@@ -1,5 +1,22 @@
 The Hedgapuss
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was sitting at the kitchen table
 as I often do in the early morning,
 with the dictionary open to the H's,
@@ -53,3 +70,6 @@ and outside the window a sparrow
 is doing something ordinary with a twig
 that I will watch
 until it flies.
+
+---
+Author's Note:

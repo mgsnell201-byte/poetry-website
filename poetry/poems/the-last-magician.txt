@@ -1,5 +1,22 @@
 The Last Magician
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 We build our houses card by card, each morning
 a new floor added to the tower
 that will not stand—yet still we climb
@@ -56,3 +73,6 @@ our small eternities on tomorrow,
 still we shuffle through our days
 as if the house always wins
 for everyone but us.
+
+---
+Author's Note:

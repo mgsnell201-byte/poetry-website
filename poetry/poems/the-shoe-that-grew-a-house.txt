@@ -1,5 +1,22 @@
 The Shoe That Grew a House
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 An old leather shoe went wandering far,
 Over hilltops and meadows and streams,
 With no one to wear it and nowhere to be,
@@ -39,3 +56,6 @@ So if ever you wander the woods and you see
 A shoe with a chimney on top,
 Remember it wandered as far as could be
 Till it found the right place to plop.
+
+---
+Author's Note:

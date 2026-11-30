@@ -1,5 +1,22 @@
 Surface
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 It began in Latin:
 super, above,
 facies, face.
@@ -83,3 +100,6 @@ holding on,
 rising to meet the air,
 so that for once
 it can hold you up.
+
+---
+Author's Note:

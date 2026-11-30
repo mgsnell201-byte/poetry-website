@@ -1,5 +1,22 @@
 The Autumn Alchemist
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Beneath a blue-green cap of woven mist,
 He stirs the pot with gnarled, weathered wrist.
 A woodland keeper in his hidden nook,
@@ -24,3 +41,6 @@ So, in the heart of this cozy, wild domain,
 The gnome alchemist, unbothered by the rain,
 Tends to his kettle with a patient eye,
 And fills the woods with spice as time drifts by.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Rusted Scythe
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Beneath the weighted branches of the oak,
 Where silence wraps itself in winter's breath,
 A rusted scythe lies buried in the drift—
@@ -24,3 +41,6 @@ Yet something stirs within this quiet scene:
 The blade endures though seasons overwhelm.
 Perhaps in spring the snow will melt away
 And earth will show what time cannot destroy.
+
+---
+Author's Note:

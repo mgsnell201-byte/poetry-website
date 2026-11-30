@@ -452,7 +452,7 @@ document.addEventListener('DOMContentLoaded', () => {
             el.className = item ? 'piece-nav-btn' : 'piece-nav-btn is-disabled';
             el.textContent = isNext ? `${label} \u2192` : `\u2190 ${label}`;
             if (item) {
-              el.href = `${item.stem}.html`;
+              el.href = item.stem;
               if (item.title) el.title = item.title;
             } else {
               el.setAttribute('aria-disabled', 'true');

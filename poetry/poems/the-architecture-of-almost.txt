@@ -1,5 +1,22 @@
 The Architecture of Almost
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 We build with air, with breath, with sound—
 each "soon" a brick, each "fine" a stone,
 until the house is thick with walls
@@ -32,3 +49,6 @@ we’ll whisper "just another day"
 
 into the dust where meaning fled—
 not with thunder, but with "said."
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Unspoken
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 She does not speak her need, nor should she—
 Words are the cool web that would betray
 What silence holds more close than any vow.
@@ -41,3 +58,6 @@ Against my cheek as if to check I breathed.
 I did not ask her why. We have bequeathed
 Our meanings to the dark. It knows us best.
 The word for love is: leaving it no trace.
+
+---
+Author's Note:

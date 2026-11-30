@@ -1,5 +1,22 @@
 Eye See You, I Spy
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 "Eye see you!" roared the Old Man’s voice,
 His squint was sharp, he had no choice.
 "I spy!" the mouse squeaked, bold and spry,
@@ -19,3 +36,6 @@ They boasted loud, their eyes like hawks,
 Saw rash and gash, old clocks and socks.
 "I’m king of sight!" each claimed with glee,
 Till both got lost in what they’d see.
+
+---
+Author's Note:

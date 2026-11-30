@@ -1,5 +1,22 @@
 Dr. Chen's Practice
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I want to tell you about Dr. Chen
 who spends his mornings smoothing out wrinkles
 on dogs whose ancestors were bred to have them.
@@ -43,3 +60,6 @@ walking out of his office into the afternoon light,
 their faces unfamiliar even to themselves,
 wondering if beauty is always this practical,
 this kind, this absolutely necessary.
+
+---
+Author's Note:

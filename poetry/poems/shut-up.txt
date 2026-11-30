@@ -1,5 +1,22 @@
 Shut Up
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I had been at it for weeks,
 holding a cracker near the cage
 and repeating simple words—
@@ -35,3 +52,6 @@ The cracker sat on the desk beside the cold coffee.
 Somewhere in the house, a door
 opened by itself in a small draft,
 then slowly closed.
+
+---
+Author's Note:

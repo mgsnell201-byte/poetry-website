@@ -1,5 +1,22 @@
 The Ant and the Grasshopper
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 All morning I have been sitting at this desk
 with a cup of coffee going cold beside me,
 watching through the window as a few leaves
@@ -48,3 +65,6 @@ the light beginning to leave the fields,
 listening for a moment longer
 than he would ever admit to anyone,
 before he turned and walked on?
+
+---
+Author's Note:

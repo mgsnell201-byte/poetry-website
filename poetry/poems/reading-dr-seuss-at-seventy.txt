@@ -1,5 +1,22 @@
 Reading Dr. Seuss at Seventy
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I found myself this morning reading "The Sneetches"
 to no one in particular, just the coffee maker
 and the morning light slanting through the kitchen window,
@@ -55,3 +72,6 @@ in your kitchen, alone, realizing
 that the books we thought were teaching children
 were actually teaching the adults we'd become,
 if we were paying attention.
+
+---
+Author's Note:

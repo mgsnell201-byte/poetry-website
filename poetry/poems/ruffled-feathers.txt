@@ -1,5 +1,22 @@
 Ruffled Feathers
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I hold my morning brew tight, I say, I say,
 This rooster’s angrier than a hen in a storm.
 My red comb flares, steam rises like a train’s scream,
@@ -19,3 +36,6 @@ Step back, you pesky chicks, give me room,
 My brew’s too hot for your nonsense today.
 This rooster’s got plans, got fire, got flair,
 So watch out, world—I’m rulin’ this mornin’!
+
+---
+Author's Note:

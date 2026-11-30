@@ -1,5 +1,22 @@
 No Words of Mine
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 You stayed tonight to ease the pain
 But I can feel what still remains
 Don't tell me things you don't believe
@@ -42,3 +59,6 @@ Our borrowed night has turned to day
 I watch you turn and walk away
 There's nothing left for me to say
 No words of mine will ever make you stay
+
+---
+Author's Note:

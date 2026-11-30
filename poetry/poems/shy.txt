@@ -1,5 +1,22 @@
 Shy
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 You say you've heard my every thought,
 Like pages you've already caught.
 But books don't speak their deepest part -
@@ -14,3 +31,6 @@ So name me shy, if you must—
 But soil isn't less than dust.
 What grows in silence stands alone,
 Its roots the strength no eye has shown.
+
+---
+Author's Note:

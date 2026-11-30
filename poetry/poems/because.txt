@@ -1,5 +1,22 @@
 'Because'
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In hush of dusk, by embers slow,
 I craved the secrets that did flow,
 From depths of her obsidian eyes,
@@ -36,3 +53,6 @@ Let starlight hush doubt's fragile plea,
 In boundless skies, where hearts agree.
 On cosmic tapestry, souls entwine,
 Love's echo, endless, yours and mine.
+
+---
+Author's Note:

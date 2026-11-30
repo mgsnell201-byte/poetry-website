@@ -1,5 +1,22 @@
 The Doggone Nap
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 There once was a hound hilariously dozy,
 In polka-dot pajamas, wrinkled, weird, and wild.
 He dreamed of bacon—soft and sweet and cozy,
@@ -19,3 +36,6 @@ But then he woke—a twitch, a startled leap,
 The bacon’s scent had tugged him from his doze.
 Reality returned with smells so deep—
 He’d soaked his jammies. A soggy tale, I suppose.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Does Two Plus Two Equal Four?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 My teacher says that two plus two
 Will always equal four,
 But I say that's ridiculous—
@@ -24,3 +41,6 @@ My teacher frowned and shook her head
 And pointed to the door,
 But I still say that two plus two
 Might not be always four.
+
+---
+Author's Note:

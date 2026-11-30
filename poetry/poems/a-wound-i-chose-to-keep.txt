@@ -1,5 +1,22 @@
 A Wound I Chose to Keep
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I remember missing you—a clock upon the shelf,
 whose weights I wind each evening to maintain my fragile self.
 Its pendulum of silver, a hypnotic, swaying sigh,
@@ -27,3 +44,6 @@ this burden is a testament, this clockwork of remembering.
 
 And in its constant motion, in its precisely measured pain,
 I prove that some goodbyes are not an ending, but a reign.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Beautiful .
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I want to tell you about the period,
 that small black dot we've been placing
 at the end of our sentences since grade school,
@@ -63,3 +80,6 @@ before we lean forward again into the mystery
 of the next sentence, which is already forming
 on our lips, already reaching toward
 its own necessary and beautiful conclusion.
+
+---
+Author's Note:

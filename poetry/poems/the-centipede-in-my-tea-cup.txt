@@ -1,5 +1,22 @@
 The Centipede in My Tea Cup
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 You know how sometimes you reach for a cup
 without looking, your hand already anticipating
 the smooth curve of porcelain,
@@ -49,3 +66,6 @@ why the centipede gets a poem
 while a thousand ordinary mornings
 slip away unnoticed,
 like water through a drain.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Rose Bed
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 She said, "I want no common rest,
 no linen white and plain.
 Go cut the roses from the east
@@ -44,3 +61,6 @@ Yet still we cut them, still we lie
 in what we know will fade—
 the softness and the thorn at once.
 This is how love is made.
+
+---
+Author's Note:

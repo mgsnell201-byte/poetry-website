@@ -1,5 +1,22 @@
 The Lawnship
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Ragnar the Brave, a Viking so bold,
 In a cardboard helm, a sight to behold.
 His companion, loyal and true,
@@ -22,3 +39,6 @@ The mighty lawnship parked safe on the lawn.
 
 For Ragnar the Brave was just seven years old,
 And Ember the Drake was his cat, truth be told.
+
+---
+Author's Note:

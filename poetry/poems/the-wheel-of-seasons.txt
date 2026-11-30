@@ -1,5 +1,22 @@
 The Wheel of Seasons
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[x] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[x] Short Reads
+
 When spring arrives with gentle hands of rain,
 She wakes the earth from winter's silent sleep,
 And bids the buried seeds their vigil keep
@@ -15,3 +32,6 @@ When every leaf has danced its way to death
 And bare-branched trees tell their eternal tale.
 Through seasons' turn, through life and gentle death,
 Love's cycle spins—and never once will fail.
+
+---
+Author's Note:

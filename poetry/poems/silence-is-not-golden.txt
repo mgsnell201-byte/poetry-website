@@ -1,5 +1,22 @@
 Silence is Not Golden
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 Silence is a luxury we can't afford
 In a world where our voices are reduced to a whisper
 Where the loudest ones get attention, while the quiet ones are ignored
@@ -17,3 +34,6 @@ But even in silence, there is strength
 
 In holding space for those who've been silenced, we can create a new sound
 A sound that's gentle, but unrelenting; a sound that's loud enough to be heard
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Weathered Windmill
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Against a saffron twilight glow,
 A windmill sags, its blades half-gone,
 Where endless seasons ebb and flow,
@@ -39,3 +56,6 @@ Yet as the light fades from the hills,
 A truth shines clear as day grows dim
 This windmill turns not of its will,
 But shows which way the wind has been.
+
+---
+Author's Note:

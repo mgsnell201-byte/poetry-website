@@ -1,5 +1,22 @@
 The Seagull
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Behold the seagull, most un-gullible of birds,
 Who speaks in screeches instead of words.
 It practices sneaky snatch-craft at the beach,
@@ -27,3 +44,6 @@ Instead, consider yourself honored to participate
 In the ancient rite they celebrate:
 To communicate with the Spirit in the sky,
 Who demands that all snacks learn to fly.
+
+---
+Author's Note:

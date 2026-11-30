@@ -1,5 +1,22 @@
 The Mirror at Seven A.M.
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I used to greet the bathroom mirror
 with something like indifference,
 the way you'd nod at a neighbor
@@ -44,3 +61,6 @@ patient as the glass itself,
 which has been practicing this same reflection
 every morning, without complaint,
 for years.
+
+---
+Author's Note:

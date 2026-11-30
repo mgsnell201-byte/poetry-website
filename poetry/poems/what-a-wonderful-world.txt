@@ -1,5 +1,22 @@
 What a Wonderful World
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Everyone thinks Louis Armstrong was singing
 about some brighter future we haven't reached yet,
 a paradise just around the corner
@@ -48,3 +65,6 @@ Look closer. Listen deeper.
 Say it with that gravelly wonder:
 What a wonderful world.
 It has been the destination all along.
+
+---
+Author's Note:

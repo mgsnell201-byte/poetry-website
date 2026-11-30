@@ -1,5 +1,22 @@
 The Weaver's Game (Long)
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In a forest where shadows twist and play,
 A weaver sat by the break of day,
 Her loom aglow with threads of fire,
@@ -62,3 +79,6 @@ The weaver, the forest, the threads of fate—
 All dreams I wove while I lay in wait.
 My family wept, their voices near,
 "She’s gone," they said, "she’s no longer here."
+
+---
+Author's Note:

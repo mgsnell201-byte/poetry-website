@@ -1,5 +1,22 @@
 The Emu's Bad Day
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[x] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[x] Short Reads
+
 Out in the garden where the wattle burns gold,
 An emu came strutting, cheeky and bold.
 He sniffed at the boronia, sweet on the breeze,
@@ -12,3 +29,6 @@ Not one sprig of wattle escaped with respect.
 
 "That bird's got a roo loose in his top paddock, love,
 Chasing his tail like there's no God above."
+
+---
+Author's Note:

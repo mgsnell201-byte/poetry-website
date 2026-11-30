@@ -1,5 +1,22 @@
 Long Time Passing
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was thinking about the crickets last night,
 how they used to fill the August evenings
 with their persistent orchestra,
@@ -61,3 +78,6 @@ until someone younger asks, "What's a cricket?"
 and I'll have to explain about the concerts in the grass,
 the summer symphonies we used to take for granted,
 back when long time passing was just a song.
+
+---
+Author's Note:

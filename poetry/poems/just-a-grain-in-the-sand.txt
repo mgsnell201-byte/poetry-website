@@ -1,5 +1,22 @@
 Just a Grain in the Sand
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Among ten thousand grains, I feel alone—
 A single speck in this vast field of stone,
 Where countless others glimmer, sharp and bright,
@@ -24,3 +41,6 @@ So let me rest among these shifting shores,
 Where waves erase what permanence implores—
 For in this gentle dissolution's art,
 I find the tender breaking of my heart.
+
+---
+Author's Note:

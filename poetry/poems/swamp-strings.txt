@@ -1,5 +1,22 @@
 Swamp Strings
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In the murky depths of a "Deliverance" swamp,
 an alligator sits, banjo cradled in scaly arms.
 His weathered overalls sag, patched with tales of mud,
@@ -18,3 +35,6 @@ The night wraps around, a blanket of shadows and reeds,
 he plays on, a swamp maestro with no need for rhythm.
 Each note a splash, each pause a breath of the bayou,
 a comical king reigning over this watery stage.
+
+---
+Author's Note:

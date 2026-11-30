@@ -1,5 +1,22 @@
 The Witchfool's Brew
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The witches found their recipe book,
 "New England Toadstool Soup!" they cheered,
 they didn't give the page a look—
@@ -24,3 +41,6 @@ They flipped the book, then screamed, "OH MY!
 We've been reading upside down!"
 They looked down at their soup and sighed—
 the health inspector's coming to town.
+
+---
+Author's Note:

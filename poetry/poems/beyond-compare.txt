@@ -1,5 +1,22 @@
 Beyond Compare
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In life's vast garden, seeds are sown,
 Each child a sprout, uniquely grown.
 Nourished by love, with care and time,
@@ -24,3 +41,6 @@ For in this garden, vast and grand,
 Each flower adds its own demand.
 Together weaving nature's art,
 A harmony of mind and heart.
+
+---
+Author's Note:

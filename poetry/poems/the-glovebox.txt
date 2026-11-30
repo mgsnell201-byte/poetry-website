@@ -1,5 +1,22 @@
 The Glovebox
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The glovebox needs a good shake before it opens,
 and when it does, the dog in the back seat
 lifts his chin from his paws to study the situation,
@@ -45,3 +62,6 @@ who drove and stopped and drove again,
 when the dog, who has been watching all along,
 lets out a sigh that steams the cold window,
 and the afternoon sunlight fills the empty passenger seat.
+
+---
+Author's Note:

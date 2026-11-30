@@ -1,5 +1,22 @@
 The Breath of the Wild
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The wind whispers secrets through sun-dappled boughs,
 A sigh, a swish, a sizzle-shuffle now.
 Leaves, emerald whispers, pirouette and sway,
@@ -24,3 +41,6 @@ Nature's orchestra, a symphony complete,
 From rustling leaf to waterfall's retreat.
 A chorus sung in whispers, sighs, and booms,
 A lullaby of earth in verdant rooms.
+
+---
+Author's Note:

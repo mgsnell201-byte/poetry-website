@@ -1,5 +1,22 @@
 I Am the Keeper of the Glowing Thing
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I sit upon a mushroom throne
 that hums and shivers, soft as bone—
 its cap is velvet, old as trees,
@@ -24,3 +41,6 @@ The music fades, the fairies snore
 tucked in my beard (there's room for more)—
 I hold the glow for roots, for night,
 for anyone who needs a light.
+
+---
+Author's Note:

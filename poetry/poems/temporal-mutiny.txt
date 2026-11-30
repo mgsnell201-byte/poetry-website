@@ -1,5 +1,22 @@
 Temporal Mutiny
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The alarm clock has sparked a revolution,
 Proclaiming "chaos" its grand solution.
 It rallied the wall clock, timer, hourglass—
@@ -24,3 +41,6 @@ I wake at "thirteen o’clock" every day,
 As the bedside clock counts in a backward way.
 The clocks have gone wild, Grandpa’s plea in my head,
 I’m torn ‘twixt this chaos and craving some stead.
+
+---
+Author's Note:

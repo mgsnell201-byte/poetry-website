@@ -1,5 +1,22 @@
 The Heart’s Wild Mathematics
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The heart speaks in crimson whispers,
 its lessons written in the salt of tears
 and the copper taste of first kisses.
@@ -50,3 +67,6 @@ to let the flood come
 and trust that you will learn to swim
 in waters deeper than reason,
 more necessary than breath.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 White Rabbit, No Apologies
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was sitting in a kitchen with cold coffee,
 listening to Grace Slick tell me to follow
 a white rabbit down a hole, and I thought:
@@ -48,3 +65,6 @@ is exactly what Grace Slick knew.
 The rabbit hops on.
 The plane is boarding.
 Ask the white rabbit what the answer is.
+
+---
+Author's Note:

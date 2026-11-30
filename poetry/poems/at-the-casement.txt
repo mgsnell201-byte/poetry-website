@@ -1,5 +1,22 @@
 At the Casement
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The casement holds a last intensity
 Of western light that trembles on the glass,
 As though the pane itself were loath to see
@@ -29,3 +46,6 @@ The casement darkens; on the sill the wren
 Lifts from its perch and vanishes in flight
 Against the bronze that deepens into slate,
 Where one last ember settles out of sight.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Surely you Jest
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 At a table set brightly with mismatched delight,
 The Mad Hatter poured tea, though it felt rather slight.
 “Would you care for some treacle?” he asked with a grin,
@@ -59,3 +76,6 @@ Where puns danced like leaves and logic took flight,
 In the land of the curious, day merged into night.
 And amid all the chaos, with courage she’d tread,
 To unlock all the wonders that lay just ahead.
+
+---
+Author's Note:

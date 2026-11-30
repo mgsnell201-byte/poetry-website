@@ -1,5 +1,22 @@
 The Smile Room
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 Through crumbled walls,
 silence seeps,
 a rotted hallway stretching into shadow.
@@ -50,3 +67,6 @@ just the weight of realization:
 I’m alive, alone,
 and this room
 is where joy came to scream its last.
+
+---
+Author's Note:

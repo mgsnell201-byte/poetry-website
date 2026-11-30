@@ -1,5 +1,22 @@
 Breathing Life in Blue
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[x] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[x] Short Reads
+
 The artist's brush, a cobalt stroke,
 On canvas dreams... a world awoke.
 He blew life into azure shades,
@@ -9,3 +26,6 @@ So blow, dear words, with every breath,
 In shades of blue, defy the death,
 For life's a tapestry, both bright and dim,
 Where blues and blows are woven in.
+
+---
+Author's Note:

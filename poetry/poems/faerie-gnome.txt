@@ -1,5 +1,22 @@
 Faerie Gnome
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[x] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[x] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Gnomey, Gnomey, earthbound dearie,
 How does your garden grow?
 With mushroom caps and acorn snaps,
@@ -24,3 +41,6 @@ Gnomey, Faerie, let's not tarry,
 Two worlds we can combine.
 With your sweet flight and my earthy might,
 We'll make a love divine.
+
+---
+Author's Note:

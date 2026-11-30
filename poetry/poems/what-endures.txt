@@ -1,5 +1,22 @@
 What Endures
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 In Abydos, wrapped in linen fine and old,
 Queen Weret rests beside her cat of gold.
 The priests had carved her name in stone with care,
@@ -24,3 +41,6 @@ But in the museum gift shop down below,
 it's stuffed toy cats that steal the entire show—
 while Weret's postcards gather dust on shelves,
 her cat's the one that practically sells itself.
+
+---
+Author's Note:

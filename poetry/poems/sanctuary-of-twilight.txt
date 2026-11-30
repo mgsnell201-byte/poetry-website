@@ -1,5 +1,22 @@
 Sanctuary of Twilight
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The sky’s amber bleeds through the wound of the day,
 As the ocean reflects all the light that’s to fade,
 Each wave whispers soft as a prayer’s gentle sway,
@@ -34,3 +51,6 @@ I witness this hour when the day yields to night,
 In surrender I find there’s a power to claim,
 To be both the dark and the glow of the light,
 In twilight’s embrace where I’m whole once again.
+
+---
+Author's Note:

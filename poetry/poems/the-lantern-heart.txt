@@ -1,5 +1,22 @@
 The Lantern Heart
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I began as a traveler
 with a map full of bright highways,
 confident in my chosen route
@@ -84,3 +101,6 @@ Yes, you're afraid.
 But look—do you see
 how your own heart
 has become a lantern?
+
+---
+Author's Note:

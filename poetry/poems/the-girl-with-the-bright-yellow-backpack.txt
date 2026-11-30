@@ -1,5 +1,22 @@
 The Girl with the Bright Yellow Backpack
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I used to see her every morning at the bus stop,
 the girl with Down syndrome and the bright yellow backpack
 decorated with cartoon characters I couldn't quite name,
@@ -42,3 +59,6 @@ like someone conducting an orchestra
 only she could hear,
 and how I never once thought to ask
 what music she was listening to.
+
+---
+Author's Note:

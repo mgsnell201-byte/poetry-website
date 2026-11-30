@@ -1,5 +1,22 @@
 Huh?
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I was walking past the post office
 on Thursday
 when I heard a woman say
@@ -91,3 +108,6 @@ to know what I don’t know—
 and somehow—
 somehow,
 that felt like progress.
+
+---
+Author's Note:

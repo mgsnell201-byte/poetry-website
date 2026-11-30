@@ -1,5 +1,22 @@
 The Summons
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 She came at four, before the light,
 and stood beside the bed.
 I knew her by the cold she brought.
@@ -35,3 +52,6 @@ The rest belong to doubt.
 She leaves without a word both times.
 
 The candle carries out.
+
+---
+Author's Note:

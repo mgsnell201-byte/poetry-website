@@ -1,5 +1,22 @@
 Song of the Solitary Self
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 I sing the electric song of singular souls,
 Each breath a universe unfolding in morning mist,
 Where ancient oaks whisper secrets to wandering hearts,
@@ -55,3 +72,6 @@ Your thoughts branching like rivers toward unknown seas,
 Your heart beating its singular, irreplaceable rhythm,
 While around us the world offers its eternal invitation:
 Be yourself, completely, without apology or fear.
+
+---
+Author's Note:

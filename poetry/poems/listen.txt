@@ -1,5 +1,22 @@
 Listen
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 Have you seen them, the ancient ones,
 circling each other across the torn sky,
 their wings and hooves writing stories
@@ -49,3 +66,6 @@ Tell me—when you have lived forever,
 when you have seen every sunrise,
 what else is there to do but love
 so fiercely it reshapes the world?
+
+---
+Author's Note:

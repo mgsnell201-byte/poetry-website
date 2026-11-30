@@ -1,5 +1,22 @@
 What The Hand Remembers
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 The earth here is the color of old ceremony,
 red-brown and iron-warm beneath the fingers,
 holding the memory of a thousand plantings
@@ -38,3 +55,6 @@ while below, three seeds lie curved together
 like a word just spoken,
 already becoming something
 the sky will have to lean down to see.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Jack's Progress
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The other day I was standing in the supermarket
 among the pumpkins piled like orange cannonballs,
 wondering who Jack was anyway,
@@ -48,3 +65,6 @@ with twenty watts and a timer,
 still believing, as he did, that a carved face
 means something when you can't see
 what's watching from the other side.
+
+---
+Author's Note:

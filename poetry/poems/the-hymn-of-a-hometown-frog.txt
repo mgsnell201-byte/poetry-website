@@ -1,5 +1,22 @@
 The Hymn of a Hometown Frog
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 In murky depths where duckweed drifts,
 A bullfrog guards his watery gifts.
 No border drawn in ink or sand—
@@ -24,3 +41,6 @@ So toast the unsung, green and proud,
 Who love their patch of earth out loud.
 Some serve with drums and bright parade,
 Some serve with ribbits in the shade!
+
+---
+Author's Note:

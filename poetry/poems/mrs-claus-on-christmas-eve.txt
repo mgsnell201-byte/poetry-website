@@ -1,5 +1,22 @@
 Mrs. Claus on Christmas Eve
 
+Categories:
+[ ] Children's Halloween Poems
+[x] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[x] Nature & Seasons Poems
+[ ] Short Poems
+[x] Nature & Seasons
+[x] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 She settles in her favorite chair,
 The sleigh bells fading in the air,
 A steaming mug clasped in her hands,
@@ -24,3 +41,6 @@ The reindeer hoofprints in the snow,
 The cookies nibbled—all for show—
 She smiles to think what parents feel
 When Christmas morning makes it real.
+
+---
+Author's Note:

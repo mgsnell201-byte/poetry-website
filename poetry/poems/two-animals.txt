@@ -1,5 +1,22 @@
 Two Animals
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[x] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[x] Humor & Wit
+[ ] Faith & Reflection
+[ ] Life & Memory
+[ ] Short Reads
+
 The puppy pants against my shin,
 her spotted coat, her tucked thin skin.
 I press my palm against her ribs
@@ -24,3 +41,6 @@ Two animals, both breathing, pressed
 together, her fur against my chest.
 Her paw against my open hand,
 her breath, her pulse, where we still stand.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 Time's Gentle Whisper
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[ ] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[ ] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 I walk through time's long winding path today,
 While wisdom lights each step along my way;
 Youth's memories fade like stars at break of morn,
@@ -19,3 +36,6 @@ The years march on, and still I grow with grace,
 Each day brings wisdom at its gentle pace;
 This precious life's a gift I treasure dear,
 Like sunsets painting hope through out the year.
+
+---
+Author's Note:

@@ -1,5 +1,22 @@
 The Weight of Questions
 
+Categories:
+[ ] Children's Halloween Poems
+[ ] Christmas & Holiday Poems
+[ ] Funny & Humorous Poems
+[ ] Poems on Grief & Memory
+[ ] Love & Longing Poems
+[x] Faith & Reflection Poems
+[ ] Nature & Seasons Poems
+[ ] Short Poems
+[ ] Nature & Seasons
+[ ] Holidays & Celebrations
+[ ] Love & Longing
+[ ] Humor & Wit
+[x] Faith & Reflection
+[x] Life & Memory
+[ ] Short Reads
+
 What if the self is just a story
 we tell the mirror each morning,
 a fiction so convincing
@@ -49,3 +66,6 @@ What if the real freedom
 is not in breaking chains
 but in choosing, moment
 by moment, what to believe?
+
+---
+Author's Note:
