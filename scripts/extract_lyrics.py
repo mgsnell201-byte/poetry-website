@@ -1,26 +1,43 @@
+import shutil
+import subprocess
 import sys
 from pathlib import Path
+import numpy as np
 from faster_whisper import WhisperModel
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK_DIR = ROOT / "music" / "lyrics-extractor"
 AUDIO_EXTS = {".wav", ".mp3", ".flac", ".m4a", ".ogg", ".mp4", ".webm"}
 STANZA_GAP_SEC = 2.5
+FFMPEG = r"C:\ffmpeg\bin\ffmpeg.exe"
 
 
-def load_model() -> WhisperModel:
-    try:
-        print("Loading Whisper large-v3 on GPU (first run downloads model if not cached)...")
-        return WhisperModel("large-v3", device="cuda", compute_type="float16")
-    except Exception as exc:
-        print(f"GPU init failed ({exc}), falling back to CPU...")
-        return WhisperModel("large-v3", device="cpu", compute_type="int8")
+def decode_audio_ffmpeg(audio_path: Path) -> np.ndarray:
+    ffmpeg = FFMPEG if Path(FFMPEG).is_file() else (shutil.which("ffmpeg") or "ffmpeg")
+    res = subprocess.run(
+        [ffmpeg, "-nostdin", "-threads", "0", "-i", str(audio_path), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+        capture_output=True,
+        check=True,
+    )
+    return np.frombuffer(res.stdout, dtype=np.float32)
+
+
+def load_model(force_cpu: bool = False) -> WhisperModel:
+    if not force_cpu:
+        try:
+            print("Loading Whisper large-v3 on GPU (first run downloads model if not cached)...")
+            return WhisperModel("large-v3", device="cuda", compute_type="float16")
+        except Exception as exc:
+            print(f"GPU init failed ({exc}), falling back to CPU...")
+    print("Loading Whisper large-v3 on CPU (int8)...")
+    return WhisperModel("large-v3", device="cpu", compute_type="int8")
 
 
 def transcribe_file(model: WhisperModel, audio_path: Path, out_txt: Path) -> None:
     print(f"\nTranscribing {audio_path.name}...")
+    audio_data = decode_audio_ffmpeg(audio_path)
     segments, info = model.transcribe(
-        str(audio_path),
+        audio_data,
         language="en",
         beam_size=5,
         vad_filter=True,
@@ -63,7 +80,15 @@ def main() -> None:
         if out_txt.exists() and not force:
             print(f"Skipping {audio.name} ({out_txt.name} already exists; delete it to re-run).")
             continue
-        transcribe_file(model, audio, out_txt)
+        try:
+            transcribe_file(model, audio, out_txt)
+        except RuntimeError as exc:
+            if "cublas" in str(exc).lower() or "cudnn" in str(exc).lower() or "cuda" in str(exc).lower():
+                print(f"GPU runtime library missing ({exc}); switching to CPU...")
+                model = load_model(force_cpu=True)
+                transcribe_file(model, audio, out_txt)
+            else:
+                raise
         processed += 1
 
     print(f"\nDone! Transcribed {processed} file(s) in {WORK_DIR}.")
