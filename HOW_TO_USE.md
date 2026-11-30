@@ -25,6 +25,10 @@ Use **lowercase filenames with hyphens** (no spaces) and give matching files the
    - **Single image:** Drop your `1280 × 720` image + `.mp4` (or `.mp3`/`.wav`) with matching names into `F:\Poetry Website\music\youtube-maker\`.
    - **Multi-image slideshow (slow zoom + crossfades):** Create a subfolder (e.g., `music\youtube-maker\the-room-we-leave\`) and drop numbered `1280 × 720` images (`01.jpg`–`07.jpg`) + your `.mp4`/`.mp3`/`.wav`.
    - Double-click **`make-youtube-mp4.bat`**. The finished `<song-name>-youtube.mp4` is saved to **`Desktop\YouTube-Uploads\`**; verify it, then delete the input files from `music\youtube-maker\`.
+6. **To extract draft lyrics from an isolated vocal stem (`.wav` / `.mp3`):**
+   - Drop your vocal stem files into **`C:\Users\orca\Desktop\Lyrics-Extractor\`** *(kept on Desktop so large `.wav` files never hit Cloudflare Pages' 25 MiB limit)*.
+   - Double-click **`extract-lyrics.bat`** in `F:\Poetry Website\` (runs Whisper `large-v3` on your GPU via `ffmpeg` and saves a matching `.txt` with template header and pause breaks).
+   - Review/format the stanzas (or paste the `.txt` into chat to clean up), then save as `F:\Poetry Website\music\tracks\<song-slug>.txt` and double-click **`publish-music.bat`**.
 
 ---
 
@@ -61,7 +65,7 @@ Use **lowercase filenames with hyphens** (no spaces) and give matching files the
 ---
 
 ## 4. How to Remove a Poem
-1. Delete `poetry/poems/<poem-name>.txt`, `poetry/poems/<poem-name>.json`, and `poetry/<poem-name>.html`.
+1. Delete `poetry/poems/<poem-name>.txt`, `poetry/poems/<poem-name>.json`, `poetry/poems/<poem-name>.mp3` (if present), `poetry/<poem-name>.html`, and its cover image in `assets/images/` *(unless that image is also used by a song in `music/`)*.
 2. Double-click **`publish-poetry.bat`** to rebuild the pages and update `https://osmoticpoet.com`.
 
 ---
