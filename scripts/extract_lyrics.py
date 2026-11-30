@@ -8,8 +8,14 @@ from faster_whisper import WhisperModel
 ROOT = Path(__file__).resolve().parent.parent
 WORK_DIR = ROOT / "music" / "lyrics-extractor"
 AUDIO_EXTS = {".wav", ".mp3", ".flac", ".m4a", ".ogg", ".mp4", ".webm"}
-STANZA_GAP_SEC = 2.5
 FFMPEG = r"C:\ffmpeg\bin\ffmpeg.exe"
+LINE_GAP_SEC = 0.35
+SECTION_GAP_SEC = 1.35
+
+
+def title_from_stem(stem: str) -> str:
+    cleaned = stem.replace("-", " ").replace("_", " ").strip()
+    return cleaned.title() if cleaned else "Song Title Here"
 
 
 def decode_audio_ffmpeg(audio_path: Path) -> np.ndarray:
@@ -40,24 +46,72 @@ def transcribe_file(model: WhisperModel, audio_path: Path, out_txt: Path) -> Non
         audio_data,
         language="en",
         beam_size=5,
+        word_timestamps=True,
         vad_filter=True,
-        vad_parameters={"min_silence_duration_ms": 600},
+        vad_parameters={"min_silence_duration_ms": 400},
         condition_on_previous_text=False,
     )
 
-    lines: list[str] = []
+    lines: list[str] = [
+        title_from_stem(audio_path.stem),
+        "YouTube: https://youtu.be/VIDEO_ID",
+        "Tags: Vocal, Calm & Reflective",
+        "",
+    ]
+
+    cur_words: list[str] = []
     prev_end: float | None = None
+
+    def flush_line() -> None:
+        if not cur_words:
+            return
+        line = " ".join(cur_words).strip()
+        if line:
+            line = line[0].upper() + line[1:]
+            lines.append(line)
+        cur_words.clear()
+
     for seg in segments:
-        text = seg.text.strip()
-        if not text:
+        words = getattr(seg, "words", None) or []
+        if not words:
+            text = seg.text.strip()
+            if not text:
+                continue
+            if prev_end is not None and (seg.start - prev_end) >= SECTION_GAP_SEC:
+                flush_line()
+                if lines and lines[-1] != "":
+                    lines.append("")
+            elif prev_end is not None and (seg.start - prev_end) >= LINE_GAP_SEC:
+                flush_line()
+            cur_words.append(text)
+            prev_end = seg.end
             continue
-        if prev_end is not None and (seg.start - prev_end) >= STANZA_GAP_SEC:
-            lines.append("")
-        lines.append(text)
-        prev_end = seg.end
+
+        for w in words:
+            token = w.word.strip()
+            if not token:
+                continue
+            gap = (w.start - prev_end) if prev_end is not None else 0.0
+            if prev_end is not None and gap >= SECTION_GAP_SEC:
+                flush_line()
+                if lines and lines[-1] != "":
+                    lines.append("")
+            elif prev_end is not None and gap >= LINE_GAP_SEC and len(cur_words) >= 3:
+                flush_line()
+
+            cur_words.append(token)
+            prev_end = w.end
+
+            if token.endswith((".", "?", "!")) and len(cur_words) >= 4:
+                flush_line()
+            elif token.endswith(",") and len(cur_words) >= 9:
+                flush_line()
+
+    flush_line()
 
     out_txt.write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
-    print(f"Saved: {out_txt.name} ({len([l for l in lines if l])} lines)")
+    lyric_lines = len([l for l in lines[4:] if l])
+    print(f"Saved: {out_txt.name} ({lyric_lines} lyric lines)")
 
 
 def main() -> None:
