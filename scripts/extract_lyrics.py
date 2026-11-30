@@ -17,7 +17,7 @@ for _sp in [*site.getsitepackages(), site.getusersitepackages()]:
 from faster_whisper import WhisperModel
 
 ROOT = Path(__file__).resolve().parent.parent
-WORK_DIR = ROOT / "music" / "lyrics-extractor"
+WORK_DIR = Path.home() / "Desktop" / "Lyrics-Extractor"
 AUDIO_EXTS = {".wav", ".mp3", ".flac", ".m4a", ".ogg", ".mp4", ".webm"}
 FFMPEG = r"C:\ffmpeg\bin\ffmpeg.exe"
 LINE_GAP_SEC = 0.35
