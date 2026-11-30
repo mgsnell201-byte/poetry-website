@@ -1,8 +1,19 @@
+import os
 import shutil
+import site
 import subprocess
 import sys
 from pathlib import Path
 import numpy as np
+
+for _sp in [*site.getsitepackages(), site.getusersitepackages()]:
+    _nv = Path(_sp) / "nvidia"
+    if _nv.is_dir():
+        for _bin in _nv.glob("*/bin"):
+            if _bin.is_dir():
+                os.add_dll_directory(str(_bin))
+                os.environ["PATH"] = f"{_bin};{os.environ.get('PATH', '')}"
+
 from faster_whisper import WhisperModel
 
 ROOT = Path(__file__).resolve().parent.parent
