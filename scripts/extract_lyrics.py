@@ -1,0 +1,74 @@
+import sys
+from pathlib import Path
+from faster_whisper import WhisperModel
+
+ROOT = Path(__file__).resolve().parent.parent
+WORK_DIR = ROOT / "music" / "lyrics-extractor"
+AUDIO_EXTS = {".wav", ".mp3", ".flac", ".m4a", ".ogg", ".mp4", ".webm"}
+STANZA_GAP_SEC = 2.5
+
+
+def load_model() -> WhisperModel:
+    try:
+        print("Loading Whisper large-v3 on GPU (first run downloads model if not cached)...")
+        return WhisperModel("large-v3", device="cuda", compute_type="float16")
+    except Exception as exc:
+        print(f"GPU init failed ({exc}), falling back to CPU...")
+        return WhisperModel("large-v3", device="cpu", compute_type="int8")
+
+
+def transcribe_file(model: WhisperModel, audio_path: Path, out_txt: Path) -> None:
+    print(f"\nTranscribing {audio_path.name}...")
+    segments, info = model.transcribe(
+        str(audio_path),
+        language="en",
+        beam_size=5,
+        vad_filter=True,
+        vad_parameters={"min_silence_duration_ms": 600},
+        condition_on_previous_text=False,
+    )
+
+    lines: list[str] = []
+    prev_end: float | None = None
+    for seg in segments:
+        text = seg.text.strip()
+        if not text:
+            continue
+        if prev_end is not None and (seg.start - prev_end) >= STANZA_GAP_SEC:
+            lines.append("")
+        lines.append(text)
+        prev_end = seg.end
+
+    out_txt.write_text("\n".join(lines).strip() + "\n", encoding="utf-8")
+    print(f"Saved: {out_txt.name} ({len([l for l in lines if l])} lines)")
+
+
+def main() -> None:
+    WORK_DIR.mkdir(parents=True, exist_ok=True)
+    force = "--force" in sys.argv[1:]
+
+    audio_files = sorted(
+        p for p in WORK_DIR.iterdir()
+        if p.is_file() and not p.name.startswith("_") and p.suffix.lower() in AUDIO_EXTS
+    )
+    if not audio_files:
+        print(f"No audio/vocal stem files found in {WORK_DIR}")
+        print("Drop your vocal stem .wav or .mp3 files there and run extract-lyrics.bat again.")
+        return
+
+    model = load_model()
+    processed = 0
+    for audio in audio_files:
+        out_txt = audio.with_suffix(".txt")
+        if out_txt.exists() and not force:
+            print(f"Skipping {audio.name} ({out_txt.name} already exists; delete it to re-run).")
+            continue
+        transcribe_file(model, audio, out_txt)
+        processed += 1
+
+    print(f"\nDone! Transcribed {processed} file(s) in {WORK_DIR}.")
+    print("Review the .txt file(s), then copy to music\\tracks\\<song-slug>.txt and run publish-music.bat.")
+
+
+if __name__ == "__main__":
+    main()

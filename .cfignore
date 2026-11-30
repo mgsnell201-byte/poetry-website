@@ -6,6 +6,7 @@ scripts/
 mailer-worker/
 music/inbox/
 music/youtube-maker/
+music/lyrics-extractor/
 poetry/inbox/
 assets/images/originals/
 assets/images/_IMAGE-SIZES.txt
