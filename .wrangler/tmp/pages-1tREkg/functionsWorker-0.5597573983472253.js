@@ -939,7 +939,7 @@ async function onRequest(context2) {
 }
 __name(onRequest, "onRequest");
 
-// ../.wrangler/tmp/pages-WQ2wCH/functionsRoutes-0.7627118741925335.mjs
+// ../.wrangler/tmp/pages-1tREkg/functionsRoutes-0.679429293093623.mjs
 var routes = [
   {
     routePath: "/",
