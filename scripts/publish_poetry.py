@@ -375,8 +375,13 @@ def process_inbox() -> int:
     return count
 
 
+def poem_txt_files() -> list[Path]:
+    """Return sorted poem .txt files, excluding companion *.note.txt files."""
+    return [p for p in sorted(POEMS_DATA.glob("*.txt")) if not p.name.endswith(".note.txt")]
+
+
 def narrate_missing_poems() -> None:
-    missing = [p for p in sorted(POEMS_DATA.glob("*.txt")) if not (POEMS_DATA / f"{p.stem}.mp3").exists()]
+    missing = [p for p in poem_txt_files() if not (POEMS_DATA / f"{p.stem}.mp3").exists()]
     if not missing:
         return
     if not KOKORO_PYTHON.exists() or not KOKORO_SCRIPT.exists():
@@ -431,7 +436,7 @@ def find_cover(stem: str, prefix: str) -> str:
 
 
 def write_poem_pages() -> list[tuple[str, str]]:
-    txt_files = {p.stem: p for p in sorted(POEMS_DATA.glob("*.txt"))}
+    txt_files = {p.stem: p for p in poem_txt_files()}
 
     def sort_key(stem: str) -> float:
         meta_path = POEMS_DATA / f"{stem}.json"
@@ -907,7 +912,7 @@ def write_search_index() -> None:
         })
 
     # 3. All Poems (title, full text, Author's Note, tags/collections)
-    for p in sorted(POEMS_DATA.glob("*.txt")):
+    for p in poem_txt_files():
         stem = p.stem
         raw = p.read_text(encoding="utf-8", errors="ignore")
         title, has_t, parsed_tags, body, inline_note = parse_poem_file(raw, title_from_stem(stem))
